@@ -3,6 +3,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/thai-wander-map/',
+  base: process.env.GITHUB_ACTIONS ? '/thai-wander-map/' : '/',
   plugins: [react()],
 })
