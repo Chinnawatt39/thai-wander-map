@@ -1,0 +1,27 @@
+.region-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.region-chip {
+  border: 1px solid var(--line);
+  background: rgba(216, 209, 199, 0.04);
+  color: var(--ink-dim);
+  border-radius: 999px;
+  padding: 0.42rem 0.85rem;
+  font-size: 0.88rem;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.region-chip:hover {
+  color: var(--ink);
+  border-color: rgba(155, 199, 210, 0.7);
+}
+
+.region-chip.active {
+  background: rgba(155, 199, 210, 0.2);
+  border-color: var(--accent);
+  color: var(--sand);
+  font-weight: 600;
+}

@@ -1,0 +1,38 @@
+.exclude-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--ink-dim);
+  font-size: 0.92rem;
+  user-select: none;
+}
+
+.exclude-row input {
+  accent-color: var(--accent);
+}
+
+.controls-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.result-kicker {
+  color: var(--accent);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0.15rem;
+}
+
+.result-en {
+  color: var(--ink-dim);
+  font-size: 0.88rem;
+}
+
+.result-vibe {
+  margin: 0;
+  max-width: 36ch;
+  color: var(--ink-dim);
+  line-height: 1.45;
+}

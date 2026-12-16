@@ -1,0 +1,84 @@
+# IMAGE TODO — รูปจริงต่อจังหวัด
+
+- provinces with unique image set: **77/77**
+- provinces still with duplicates: **0**
+
+| # | จังหวัด | สถานะ |
+|---|---------|--------|
+| 1 | กระบี่ (`krabi`) | ✅ unique |
+| 2 | กรุงเทพมหานคร (`bangkok`) | ✅ unique |
+| 3 | กาญจนบุรี (`kanchanaburi`) | ✅ unique |
+| 4 | กาฬสินธุ์ (`kalasin`) | ✅ unique |
+| 5 | กำแพงเพชร (`kamphaeng-phet`) | ✅ unique |
+| 6 | ขอนแก่น (`khon-kaen`) | ✅ unique |
+| 7 | จันทบุรี (`chanthaburi`) | ✅ unique |
+| 8 | ฉะเชิงเทรา (`chachoengsao`) | ✅ unique |
+| 9 | ชลบุรี (`chon-buri`) | ✅ unique |
+| 10 | ชัยนาท (`chai-nat`) | ✅ unique |
+| 11 | ชัยภูมิ (`chaiyaphum`) | ✅ unique |
+| 12 | ชุมพร (`chumphon`) | ✅ unique |
+| 13 | ตรัง (`trang`) | ✅ unique |
+| 14 | ตราด (`trat`) | ✅ unique |
+| 15 | ตาก (`tak`) | ✅ unique |
+| 16 | นครนายก (`nakhon-nayok`) | ✅ unique |
+| 17 | นครปฐม (`nakhon-pathom`) | ✅ unique |
+| 18 | นครพนม (`nakhon-phanom`) | ✅ unique |
+| 19 | นครราชสีมา (`nakhon-ratchasima`) | ✅ unique |
+| 20 | นครศรีธรรมราช (`nakhon-si-thammarat`) | ✅ unique |
+| 21 | นครสวรรค์ (`nakhon-sawan`) | ✅ unique |
+| 22 | นนทบุรี (`nonthaburi`) | ✅ unique |
+| 23 | นราธิวาส (`narathiwat`) | ✅ unique |
+| 24 | น่าน (`nan`) | ✅ unique |
+| 25 | บึงกาฬ (`bueng-kan`) | ✅ unique |
+| 26 | บุรีรัมย์ (`buri-ram`) | ✅ unique |
+| 27 | ปทุมธานี (`pathum-thani`) | ✅ unique |
+| 28 | ประจวบคีรีขันธ์ (`prachuap-khiri-khan`) | ✅ unique |
+| 29 | ปราจีนบุรี (`prachin-buri`) | ✅ unique |
+| 30 | ปัตตานี (`pattani`) | ✅ unique |
+| 31 | พระนครศรีอยุธยา (`phra-nakhon-si-ayutthaya`) | ✅ unique |
+| 32 | พะเยา (`phayao`) | ✅ unique |
+| 33 | พังงา (`phangnga`) | ✅ unique |
+| 34 | พัทลุง (`phatthalung`) | ✅ unique |
+| 35 | พิจิตร (`phichit`) | ✅ unique |
+| 36 | พิษณุโลก (`phitsanulok`) | ✅ unique |
+| 37 | ภูเก็ต (`phuket`) | ✅ unique |
+| 38 | มหาสารคาม (`maha-sarakham`) | ✅ unique |
+| 39 | มุกดาหาร (`mukdahan`) | ✅ unique |
+| 40 | ยะลา (`yala`) | ✅ unique |
+| 41 | ยโสธร (`yasothon`) | ✅ unique |
+| 42 | ระนอง (`ranong`) | ✅ unique |
+| 43 | ระยอง (`rayong`) | ✅ unique |
+| 44 | ราชบุรี (`ratchaburi`) | ✅ unique |
+| 45 | ร้อยเอ็ด (`roi-et`) | ✅ unique |
+| 46 | ลพบุรี (`lop-buri`) | ✅ unique |
+| 47 | ลำปาง (`lampang`) | ✅ unique |
+| 48 | ลำพูน (`lamphun`) | ✅ unique |
+| 49 | ศรีสะเกษ (`si-sa-ket`) | ✅ unique |
+| 50 | สกลนคร (`sakon-nakhon`) | ✅ unique |
+| 51 | สงขลา (`songkhla`) | ✅ unique |
+| 52 | สตูล (`satun`) | ✅ unique |
+| 53 | สมุทรปราการ (`samut-prakan`) | ✅ unique |
+| 54 | สมุทรสงคราม (`samut-songkhram`) | ✅ unique |
+| 55 | สมุทรสาคร (`samut-sakhon`) | ✅ unique |
+| 56 | สระบุรี (`saraburi`) | ✅ unique |
+| 57 | สระแก้ว (`sa-kaeo`) | ✅ unique |
+| 58 | สิงห์บุรี (`sing-buri`) | ✅ unique |
+| 59 | สุพรรณบุรี (`suphan-buri`) | ✅ unique |
+| 60 | สุราษฎร์ธานี (`surat-thani`) | ✅ unique |
+| 61 | สุรินทร์ (`surin`) | ✅ unique |
+| 62 | สุโขทัย (`sukhothai`) | ✅ unique |
+| 63 | หนองคาย (`nong-khai`) | ✅ unique |
+| 64 | หนองบัวลำภู (`nong-bua-lam-phu`) | ✅ unique |
+| 65 | อำนาจเจริญ (`amnat-charoen`) | ✅ unique |
+| 66 | อุดรธานี (`udon-thani`) | ✅ unique |
+| 67 | อุตรดิตถ์ (`uttaradit`) | ✅ unique |
+| 68 | อุทัยธานี (`uthai-thani`) | ✅ unique |
+| 69 | อุบลราชธานี (`ubon-ratchathani`) | ✅ unique |
+| 70 | อ่างทอง (`ang-thong`) | ✅ unique |
+| 71 | เชียงราย (`chiang-rai`) | ✅ unique |
+| 72 | เชียงใหม่ (`chiang-mai`) | ✅ unique |
+| 73 | เพชรบุรี (`phetchaburi`) | ✅ unique |
+| 74 | เพชรบูรณ์ (`phetchabun`) | ✅ unique |
+| 75 | เลย (`loei`) | ✅ unique |
+| 76 | แพร่ (`phrae`) | ✅ unique |
+| 77 | แม่ฮ่องสอน (`mae-hong-son`) | ✅ unique |

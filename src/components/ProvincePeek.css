@@ -1,0 +1,413 @@
+.province-peek {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 4;
+  width: min(280px, calc(100% - 2rem));
+  max-height: calc(100% - 4.5rem);
+  overflow: auto;
+  padding: 0.75rem 0.8rem 0.85rem;
+  border-radius: 14px;
+  background: rgba(11, 43, 54, 0.94);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  pointer-events: none;
+  animation: peek-in 0.22s ease;
+  scrollbar-width: thin;
+}
+
+.province-peek.is-pinned {
+  position: relative;
+  top: auto;
+  right: auto;
+  inset: auto;
+  width: auto;
+  height: auto;
+  max-height: none;
+  min-height: 0;
+  border-radius: 16px;
+  border: 1px solid rgba(155, 199, 210, 0.5);
+  background: rgba(11, 43, 54, 0.94);
+  box-shadow: var(--shadow);
+  pointer-events: auto;
+  padding: 1rem 1rem 1.15rem;
+  animation: detail-slide 0.4s ease;
+  overflow: auto;
+}
+
+.peek-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: grid;
+  gap: 0.65rem;
+  margin: -0.15rem 0 0.85rem;
+  padding-bottom: 0.75rem;
+  background: rgba(11, 43, 54, 0.96);
+}
+
+.peek-status {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--sand);
+}
+
+.peek-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.peek-actions .btn {
+  min-height: 44px;
+}
+
+.peek-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 2;
+  border: 1px solid var(--line);
+  background: rgba(11, 43, 54, 0.75);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.875rem;
+  pointer-events: auto;
+}
+
+.peek-cover {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 88px;
+  background: #0b2b36;
+}
+
+.province-peek.is-pinned .peek-cover {
+  height: clamp(160px, 28vh, 260px);
+  border-radius: 16px;
+}
+
+.peek-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.peek-cover-text {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 1.1rem 0.55rem 0.45rem;
+  background: linear-gradient(transparent, rgba(11, 43, 54, 0.92));
+}
+
+.province-peek.is-pinned .peek-cover-text {
+  padding: 2rem 1rem 0.9rem;
+}
+
+.peek-region {
+  margin: 0;
+  color: var(--accent);
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.province-peek.is-pinned .peek-region {
+  font-size: 0.875rem;
+}
+
+.province-peek h2 {
+  margin: 0.1rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  line-height: 1.15;
+}
+
+.province-peek.is-pinned h2 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+}
+
+.peek-en {
+  margin: 0.05rem 0 0;
+  color: var(--ink-dim);
+  font-size: 0.875rem;
+}
+
+.province-peek.is-pinned .peek-en {
+  font-size: 0.95rem;
+}
+
+.peek-vibe {
+  margin: 0.5rem 0.15rem 0;
+  color: var(--ink-dim);
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.province-peek.is-pinned .peek-vibe {
+  margin-top: 0.9rem;
+  font-size: 1.05rem;
+  max-width: 42ch;
+  line-height: 1.55;
+}
+
+.peek-block {
+  margin-top: 0.55rem;
+  padding: 0 0.15rem;
+}
+
+.province-peek.is-pinned .peek-block {
+  margin-top: 1.2rem;
+}
+
+.peek-block h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.875rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.province-peek.is-pinned .peek-block h3 {
+  font-size: 0.95rem;
+  margin-bottom: 0.55rem;
+}
+
+.peek-hint {
+  margin: -0.15rem 0 0.45rem;
+  color: var(--ink-dim);
+  font-size: 0.875rem;
+}
+
+.province-peek.is-pinned .peek-hint {
+  font-size: 0.875rem;
+  margin-bottom: 0.55rem;
+}
+
+.peek-spots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.35rem;
+}
+
+.province-peek.is-pinned .peek-spots {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.peek-spot {
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  pointer-events: auto;
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgba(216, 209, 199, 0.04);
+  border: 1px solid rgba(155, 199, 210, 0.28);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.peek-spot:hover {
+  border-color: rgba(26, 153, 185, 0.55);
+  transform: translateY(-1px);
+}
+
+.peek-spot.is-active {
+  border-color: var(--accent-deep);
+  box-shadow: 0 0 0 1px rgba(26, 153, 185, 0.35);
+}
+
+.province-peek.is-pinned .peek-spot {
+  border-radius: 12px;
+}
+
+.peek-spot img {
+  width: 100%;
+  height: 52px;
+  object-fit: cover;
+  display: block;
+}
+
+.province-peek.is-pinned .peek-spot img {
+  height: 120px;
+}
+
+.peek-spot-caption {
+  display: block;
+  padding: 0.35rem 0.45rem 0.45rem;
+  font-size: 0.875rem;
+  line-height: 1.35;
+}
+
+.province-peek.is-pinned .peek-spot-caption {
+  padding: 0.55rem 0.65rem 0.65rem;
+  font-size: 0.9rem;
+}
+
+.place-detail {
+  margin: 0.9rem 0.15rem 0;
+  padding: 0.85rem 0.9rem;
+  border-radius: 12px;
+  background: rgba(216, 209, 199, 0.04);
+  border: 1px solid rgba(155, 199, 210, 0.35);
+}
+
+.province-peek.is-pinned .place-detail {
+  margin-top: 1.15rem;
+  padding: 1rem 1.05rem;
+}
+
+.place-detail-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.55rem;
+}
+
+.place-detail-head h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--sand);
+}
+
+.province-peek.is-pinned .place-detail-head h3 {
+  font-size: 1.25rem;
+}
+
+.place-detail-close {
+  flex: 0 0 auto;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink-dim);
+  border-radius: 999px;
+  padding: 0.35rem 0.7rem;
+  min-height: 44px;
+  font-size: 0.875rem;
+}
+
+.place-detail-status {
+  margin: 0;
+  color: var(--ink-dim);
+  font-size: 0.88rem;
+}
+
+.place-detail-status.is-error {
+  color: #9bc7d2;
+}
+
+.place-detail-extract {
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.9rem;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}
+
+.province-peek.is-pinned .place-detail-extract {
+  font-size: 0.98rem;
+}
+
+.place-detail-meta {
+  margin: 0.75rem 0 0;
+  color: var(--ink-dim);
+  font-size: 0.875rem;
+}
+
+.place-detail-meta a {
+  color: var(--accent);
+}
+
+.peek-foods {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.28rem;
+  padding-left: 0;
+  list-style: none;
+  margin: 0;
+}
+
+.peek-foods li {
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(155, 199, 210, 0.16);
+  border: 1px solid rgba(155, 199, 210, 0.28);
+  font-size: 0.875rem;
+}
+
+.province-peek.is-pinned .peek-foods li {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.88rem;
+}
+
+.peek-meta {
+  margin: 0.6rem 0.15rem 0;
+  font-size: 0.875rem;
+  color: var(--ink-dim);
+}
+
+.province-peek.is-pinned .peek-meta {
+  margin-top: 1.2rem;
+  font-size: 0.9rem;
+}
+
+@keyframes peek-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes detail-slide {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .province-peek:not(.is-pinned) {
+    display: none;
+  }
+
+  .province-peek.is-pinned {
+    min-height: 0;
+    max-height: none;
+    border-left: none;
+    border-top: 1px solid rgba(155, 199, 210, 0.5);
+    border-radius: 0;
+    padding: 1rem;
+  }
+
+  .province-peek.is-pinned .peek-cover {
+    height: 120px;
+  }
+
+  .province-peek.is-pinned h2 {
+    font-size: 1.45rem;
+  }
+
+  .province-peek.is-pinned .peek-spot img {
+    height: 72px;
+  }
+
+  .province-peek.is-pinned .peek-spots {
+    grid-template-columns: 1fr;
+  }
+}

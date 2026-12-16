@@ -1,0 +1,178 @@
+.map-shell {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  touch-action: pan-x pan-y;
+  cursor: grab;
+}
+
+.map-shell.is-zoomed {
+  touch-action: none;
+}
+
+.map-shell:active {
+  cursor: grabbing;
+}
+
+.thailand-map {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.province {
+  fill: var(--map-base);
+  stroke: var(--map-stroke);
+  stroke-width: 0.9;
+  cursor: pointer;
+  transition: fill 0.2s ease, stroke 0.2s ease, opacity 0.2s ease;
+  vector-effect: non-scaling-stroke;
+}
+
+.province:hover:not(.is-visited):not(.is-current):not(.is-random) {
+  fill: var(--map-hover);
+}
+
+.province:focus {
+  outline: none;
+}
+
+.province.is-visited {
+  fill: url("#visited-fill");
+  stroke: var(--bg-deep);
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+  paint-order: fill stroke;
+}
+
+.province.is-current {
+  fill: url("#current-fill");
+  stroke: #13565f;
+  stroke-width: 1.6;
+  animation: pulse-current 1.8s ease-in-out infinite;
+}
+
+.province.is-visited.is-current,
+.province.is-visited.is-random,
+.province.is-visited.is-active:not(.is-random):not(.is-current) {
+  stroke: var(--bg-deep);
+  stroke-width: 2.2;
+  stroke-dasharray: none;
+  stroke-linejoin: round;
+  paint-order: fill stroke;
+}
+
+.province.is-random {
+  fill: url("#random-fill");
+  stroke: #d8d1c7;
+  stroke-width: 2;
+  animation: pop-random 0.7s ease;
+}
+
+.province.is-active:not(.is-random):not(.is-current) {
+  stroke: #d8d1c7;
+  stroke-width: 1.5;
+  filter: brightness(1.12);
+}
+
+.province.is-dim {
+  opacity: 0.28;
+}
+
+.province:focus-visible {
+  stroke: var(--accent);
+  stroke-width: 2.6;
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.map-tooltip {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 3;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(11, 43, 54, 0.85);
+  border: 1px solid var(--line);
+  font-size: 0.875rem;
+  pointer-events: none;
+}
+
+.map-zoom {
+  position: absolute;
+  z-index: 5;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.map-zoom button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.35rem 0.7rem;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(11, 43, 54, 0.9);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.map-zoom button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+@keyframes pulse-current {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.82;
+  }
+}
+
+@keyframes pop-random {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    filter: brightness(1.25);
+  }
+  100% {
+    filter: brightness(1);
+  }
+}
+
+@media (max-width: 900px) {
+  .map-shell {
+    display: flex;
+    flex-direction: column;
+  }
+
+
+  .thailand-map {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: auto;
+  }
+
+  .map-tooltip {
+    top: auto;
+    bottom: 0.65rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .province.is-current,
+  .province.is-random {
+    animation: none;
+  }
+}

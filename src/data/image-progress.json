@@ -1,0 +1,389 @@
+{
+  "provinces": {
+    "krabi": {
+      "nameTh": "กระบี่",
+      "status": "done",
+      "unique": true
+    },
+    "bangkok": {
+      "nameTh": "กรุงเทพมหานคร",
+      "status": "done",
+      "unique": true
+    },
+    "kanchanaburi": {
+      "nameTh": "กาญจนบุรี",
+      "status": "done",
+      "unique": true
+    },
+    "kalasin": {
+      "nameTh": "กาฬสินธุ์",
+      "status": "partial",
+      "unique": false
+    },
+    "kamphaeng-phet": {
+      "nameTh": "กำแพงเพชร",
+      "status": "partial",
+      "unique": false
+    },
+    "khon-kaen": {
+      "nameTh": "ขอนแก่น",
+      "status": "partial",
+      "unique": false
+    },
+    "chanthaburi": {
+      "nameTh": "จันทบุรี",
+      "status": "partial",
+      "unique": false
+    },
+    "chachoengsao": {
+      "nameTh": "ฉะเชิงเทรา",
+      "status": "done",
+      "unique": true
+    },
+    "chon-buri": {
+      "nameTh": "ชลบุรี",
+      "status": "done",
+      "unique": true
+    },
+    "chai-nat": {
+      "nameTh": "ชัยนาท",
+      "status": "partial",
+      "unique": false
+    },
+    "chaiyaphum": {
+      "nameTh": "ชัยภูมิ",
+      "status": "done",
+      "unique": true
+    },
+    "chumphon": {
+      "nameTh": "ชุมพร",
+      "status": "partial",
+      "unique": false
+    },
+    "trang": {
+      "nameTh": "ตรัง",
+      "status": "partial",
+      "unique": false
+    },
+    "trat": {
+      "nameTh": "ตราด",
+      "status": "partial",
+      "unique": false
+    },
+    "tak": {
+      "nameTh": "ตาก",
+      "status": "partial",
+      "unique": false
+    },
+    "nakhon-nayok": {
+      "nameTh": "นครนายก",
+      "status": "partial",
+      "unique": false
+    },
+    "nakhon-pathom": {
+      "nameTh": "นครปฐม",
+      "status": "partial",
+      "unique": false
+    },
+    "nakhon-phanom": {
+      "nameTh": "นครพนม",
+      "status": "partial",
+      "unique": false
+    },
+    "nakhon-ratchasima": {
+      "nameTh": "นครราชสีมา",
+      "status": "partial",
+      "unique": false
+    },
+    "nakhon-si-thammarat": {
+      "nameTh": "นครศรีธรรมราช",
+      "status": "partial",
+      "unique": false
+    },
+    "nakhon-sawan": {
+      "nameTh": "นครสวรรค์",
+      "status": "done",
+      "unique": true
+    },
+    "nonthaburi": {
+      "nameTh": "นนทบุรี",
+      "status": "partial",
+      "unique": false
+    },
+    "narathiwat": {
+      "nameTh": "นราธิวาส",
+      "status": "partial",
+      "unique": false
+    },
+    "nan": {
+      "nameTh": "น่าน",
+      "status": "partial",
+      "unique": false
+    },
+    "bueng-kan": {
+      "nameTh": "บึงกาฬ",
+      "status": "partial",
+      "unique": false
+    },
+    "buri-ram": {
+      "nameTh": "บุรีรัมย์",
+      "status": "done",
+      "unique": true
+    },
+    "pathum-thani": {
+      "nameTh": "ปทุมธานี",
+      "status": "done",
+      "unique": true
+    },
+    "prachuap-khiri-khan": {
+      "nameTh": "ประจวบคีรีขันธ์",
+      "status": "partial",
+      "unique": false
+    },
+    "prachin-buri": {
+      "nameTh": "ปราจีนบุรี",
+      "status": "partial",
+      "unique": false
+    },
+    "pattani": {
+      "nameTh": "ปัตตานี",
+      "status": "partial",
+      "unique": false
+    },
+    "phra-nakhon-si-ayutthaya": {
+      "nameTh": "พระนครศรีอยุธยา",
+      "status": "partial",
+      "unique": false
+    },
+    "phayao": {
+      "nameTh": "พะเยา",
+      "status": "partial",
+      "unique": false
+    },
+    "phangnga": {
+      "nameTh": "พังงา",
+      "status": "done",
+      "unique": true
+    },
+    "phatthalung": {
+      "nameTh": "พัทลุง",
+      "status": "done",
+      "unique": true
+    },
+    "phichit": {
+      "nameTh": "พิจิตร",
+      "status": "done",
+      "unique": true
+    },
+    "phitsanulok": {
+      "nameTh": "พิษณุโลก",
+      "status": "partial",
+      "unique": false
+    },
+    "phuket": {
+      "nameTh": "ภูเก็ต",
+      "status": "partial",
+      "unique": false
+    },
+    "maha-sarakham": {
+      "nameTh": "มหาสารคาม",
+      "status": "partial",
+      "unique": false
+    },
+    "mukdahan": {
+      "nameTh": "มุกดาหาร",
+      "status": "partial",
+      "unique": false
+    },
+    "yala": {
+      "nameTh": "ยะลา",
+      "status": "partial",
+      "unique": false
+    },
+    "yasothon": {
+      "nameTh": "ยโสธร",
+      "status": "partial",
+      "unique": false
+    },
+    "ranong": {
+      "nameTh": "ระนอง",
+      "status": "partial",
+      "unique": false
+    },
+    "rayong": {
+      "nameTh": "ระยอง",
+      "status": "partial",
+      "unique": false
+    },
+    "ratchaburi": {
+      "nameTh": "ราชบุรี",
+      "status": "partial",
+      "unique": false
+    },
+    "roi-et": {
+      "nameTh": "ร้อยเอ็ด",
+      "status": "done",
+      "unique": true
+    },
+    "lop-buri": {
+      "nameTh": "ลพบุรี",
+      "status": "done",
+      "unique": true
+    },
+    "lampang": {
+      "nameTh": "ลำปาง",
+      "status": "partial",
+      "unique": false
+    },
+    "lamphun": {
+      "nameTh": "ลำพูน",
+      "status": "partial",
+      "unique": false
+    },
+    "si-sa-ket": {
+      "nameTh": "ศรีสะเกษ",
+      "status": "partial",
+      "unique": false
+    },
+    "sakon-nakhon": {
+      "nameTh": "สกลนคร",
+      "status": "done",
+      "unique": true
+    },
+    "songkhla": {
+      "nameTh": "สงขลา",
+      "status": "partial",
+      "unique": false
+    },
+    "satun": {
+      "nameTh": "สตูล",
+      "status": "partial",
+      "unique": false
+    },
+    "samut-prakan": {
+      "nameTh": "สมุทรปราการ",
+      "status": "done",
+      "unique": true
+    },
+    "samut-songkhram": {
+      "nameTh": "สมุทรสงคราม",
+      "status": "partial",
+      "unique": false
+    },
+    "samut-sakhon": {
+      "nameTh": "สมุทรสาคร",
+      "status": "partial",
+      "unique": false
+    },
+    "saraburi": {
+      "nameTh": "สระบุรี",
+      "status": "done",
+      "unique": true
+    },
+    "sa-kaeo": {
+      "nameTh": "สระแก้ว",
+      "status": "partial",
+      "unique": false
+    },
+    "sing-buri": {
+      "nameTh": "สิงห์บุรี",
+      "status": "done",
+      "unique": true
+    },
+    "suphan-buri": {
+      "nameTh": "สุพรรณบุรี",
+      "status": "partial",
+      "unique": false
+    },
+    "surat-thani": {
+      "nameTh": "สุราษฎร์ธานี",
+      "status": "partial",
+      "unique": false
+    },
+    "surin": {
+      "nameTh": "สุรินทร์",
+      "status": "partial",
+      "unique": false
+    },
+    "sukhothai": {
+      "nameTh": "สุโขทัย",
+      "status": "done",
+      "unique": true
+    },
+    "nong-khai": {
+      "nameTh": "หนองคาย",
+      "status": "partial",
+      "unique": false
+    },
+    "nong-bua-lam-phu": {
+      "nameTh": "หนองบัวลำภู",
+      "status": "partial",
+      "unique": false
+    },
+    "amnat-charoen": {
+      "nameTh": "อำนาจเจริญ",
+      "status": "partial",
+      "unique": false
+    },
+    "udon-thani": {
+      "nameTh": "อุดรธานี",
+      "status": "partial",
+      "unique": false
+    },
+    "uttaradit": {
+      "nameTh": "อุตรดิตถ์",
+      "status": "partial",
+      "unique": false
+    },
+    "uthai-thani": {
+      "nameTh": "อุทัยธานี",
+      "status": "partial",
+      "unique": false
+    },
+    "ubon-ratchathani": {
+      "nameTh": "อุบลราชธานี",
+      "status": "partial",
+      "unique": false
+    },
+    "ang-thong": {
+      "nameTh": "อ่างทอง",
+      "status": "done",
+      "unique": true
+    },
+    "chiang-rai": {
+      "nameTh": "เชียงราย",
+      "status": "done",
+      "unique": true
+    },
+    "chiang-mai": {
+      "nameTh": "เชียงใหม่",
+      "status": "partial",
+      "unique": false
+    },
+    "phetchaburi": {
+      "nameTh": "เพชรบุรี",
+      "status": "done",
+      "unique": true
+    },
+    "phetchabun": {
+      "nameTh": "เพชรบูรณ์",
+      "status": "done",
+      "unique": true
+    },
+    "loei": {
+      "nameTh": "เลย",
+      "status": "done",
+      "unique": true
+    },
+    "phrae": {
+      "nameTh": "แพร่",
+      "status": "partial",
+      "unique": false
+    },
+    "mae-hong-son": {
+      "nameTh": "แม่ฮ่องสอน",
+      "status": "done",
+      "unique": true
+    }
+  }
+}

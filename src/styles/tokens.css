@@ -1,0 +1,23 @@
+:root {
+  --bg-deep: #0b2b36;
+  --bg-mid: #13565f;
+  --bg-panel: rgba(11, 43, 54, 0.92);
+  --sand: #d8d1c7;
+  --sand-muted: rgba(216, 209, 199, 0.62);
+  --map-base: #13565f;
+  --map-stroke: #9bc7d2;
+  --map-visited: #9bc7d2;
+  --map-current: #d8d1c7;
+  --map-random: #e09a45;
+  --map-hover: #1a99b9;
+  --ink: #d8d1c7;
+  --ink-dim: rgba(216, 209, 199, 0.72);
+  --accent: #9bc7d2;
+  --accent-deep: #1a99b9;
+  --accent-action: #e09a45;
+  --line: rgba(155, 199, 210, 0.45);
+  --shadow: 0 18px 50px rgba(11, 43, 54, 0.55);
+  --radius: 14px;
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-body: "Sarabun", "Trebuchet MS", sans-serif;
+}

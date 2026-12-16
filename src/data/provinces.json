@@ -1,0 +1,2311 @@
+[
+  {
+    "id": "krabi",
+    "nameTh": "กระบี่",
+    "nameEn": "Krabi",
+    "region": "south",
+    "highlights": [
+      {
+        "title": "อ่าวไร่เลย์",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Railay.jpg/500px-Railay.jpg"
+      },
+      {
+        "title": "เกาะพีพี",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/From_a_Beach_in_Phi_Phi_Don.jpg/500px-From_a_Beach_in_Phi_Phi_Don.jpg"
+      },
+      {
+        "title": "ถ้ำมรกต",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Inside_the_emerald_cave_%288161381748%29.jpg/500px-Inside_the_emerald_cave_%288161381748%29.jpg"
+      },
+      {
+        "title": "หาดทับแขก",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B8%97%E0%B8%B1%E0%B8%9A%E0%B9%81%E0%B8%82%E0%B8%81_%2C_Tup_Kaek_beach_-_panoramio.jpg/500px-%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B8%97%E0%B8%B1%E0%B8%9A%E0%B9%81%E0%B8%82%E0%B8%81_%2C_Tup_Kaek_beach_-_panoramio.jpg"
+      }
+    ],
+    "foods": [
+      "ต้มยำทะเล",
+      "ผัดไทยกุ้งสด",
+      "ผลไม้สด"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–เม.ย.",
+    "vibe": "หน้าผาหินปูนกับน้ำทะเลใส",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/KohPhiPhi.JPG/500px-KohPhiPhi.JPG"
+  },
+  {
+    "id": "bangkok",
+    "nameTh": "กรุงเทพมหานคร",
+    "nameEn": "Bangkok",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "วัดพระแก้ว",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Temple_of_the_Emerald_Buddha.jpg/500px-Temple_of_the_Emerald_Buddha.jpg"
+      },
+      {
+        "title": "ตลาดนัดจตุจักร",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Chatuchak_Clock_Tower_%2828102254850%29.jpg/500px-Chatuchak_Clock_Tower_%2828102254850%29.jpg"
+      },
+      {
+        "title": "แม่น้ำเจ้าพระยา",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Chao_Phraya_River_-_Bangkok_-_northwards_-_from_King_Taksin_Bridge_-_2021.jpg/500px-Chao_Phraya_River_-_Bangkok_-_northwards_-_from_King_Taksin_Bridge_-_2021.jpg"
+      },
+      {
+        "title": "ย่านเยาวราช",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Yaowarat_at_night_%2832455695783%29.jpg/500px-Yaowarat_at_night_%2832455695783%29.jpg"
+      },
+      {
+        "title": "ICONSIAM",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Iconsiam_Skyscrapers.jpg/500px-Iconsiam_Skyscrapers.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "มะม่วงข้าวเหนียว",
+      "ต้มยำกุ้ง"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "เมืองที่ไม่เคยหลับ วัฒนธรรมกับจังหวะโมเดิร์นอยู่ด้วยกัน",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/4Y1A1159_Bangkok_%2833536795515%29.jpg/500px-4Y1A1159_Bangkok_%2833536795515%29.jpg"
+  },
+  {
+    "id": "kanchanaburi",
+    "nameTh": "กาญจนบุรี",
+    "nameEn": "Kanchanaburi",
+    "region": "west",
+    "highlights": [
+      {
+        "title": "สะพานข้ามแม่น้ำแคว",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Kwai_bridge.jpg/500px-Kwai_bridge.jpg"
+      },
+      {
+        "title": "น้ำตกเอราวัณ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Erawan_National_Park_Waterfall_sign_by_Don_Ramey_Logan.jpg/500px-Erawan_National_Park_Waterfall_sign_by_Don_Ramey_Logan.jpg"
+      },
+      {
+        "title": "อุทยานแห่งชาติเขาแหลม",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%A7%E0%B8%B1%E0%B8%A7.jpg/500px-%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%A7%E0%B8%B1%E0%B8%A7.jpg"
+      },
+      {
+        "title": "เมืองโบราณ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Sangphet_Prasat_%28I%29.jpg/500px-Sangphet_Prasat_%28I%29.jpg"
+      }
+    ],
+    "foods": [
+      "แกงไตปลา",
+      "ปลาแม่น้ำแคว",
+      "ผลไม้สวน"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "แม่น้ำ ป่าไม้ และประวัติศาสตร์สงคราม",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Kanchanaburi%2C_Thailand%2C_Acacia_tree.jpg/500px-Kanchanaburi%2C_Thailand%2C_Acacia_tree.jpg"
+  },
+  {
+    "id": "kalasin",
+    "nameTh": "กาฬสินธุ์",
+    "nameEn": "Kalasin",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "พระธาตุยาคู",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A2%E0%B8%B2%E0%B8%84%E0%B8%B9.JPG/500px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A2%E0%B8%B2%E0%B8%84%E0%B8%B9.JPG"
+      },
+      {
+        "title": "บึงแก่นนครกาฬสินธุ์",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/COVID-19_Outbreak_Cases_in_Thailand.svg"
+      },
+      {
+        "title": "วนอุทยานแห่งชาติภูผาแดง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lang_An_Ma_%2C%2CPha_Chu_Thong%2C_Phu_Pha_Daeng_%2CPhu_Luang.jpg/500px-Lang_An_Ma_%2C%2CPha_Chu_Thong%2C_Phu_Pha_Daeng_%2CPhu_Luang.jpg"
+      }
+    ],
+    "foods": [
+      "ส้มตำ",
+      "ลาบ",
+      "ไก่ย่าง"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "กาฬสินธุ์ — ใจกว้างแบบอีสาน อาหารรสจัด และท้องทุ่งกว้าง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Nong_Bua%2C_Nong_Kung_Si_District%2C_Kalasin_46220%2C_Thailand_-_panoramio.jpg/500px-Nong_Bua%2C_Nong_Kung_Si_District%2C_Kalasin_46220%2C_Thailand_-_panoramio.jpg"
+  },
+  {
+    "id": "kamphaeng-phet",
+    "nameTh": "กำแพงเพชร",
+    "nameEn": "Kamphaeng Phet",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "อุทยานประวัติศาสตร์กำแพงเพชร",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Kamphaeng_Phet_Historical_Park.jpg/500px-Kamphaeng_Phet_Historical_Park.jpg"
+      },
+      {
+        "title": "คลองลาน",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Klonglan_waterfall_03.jpg/500px-Klonglan_waterfall_03.jpg"
+      },
+      {
+        "title": "วัดพระแก้วกำแพงเพชร",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Kamphaeng_Phet_historical_park_01.JPG"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "กำแพงเพชร — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Wat_Chang_Rob_1.JPG/500px-Wat_Chang_Rob_1.JPG"
+  },
+  {
+    "id": "khon-kaen",
+    "nameTh": "ขอนแก่น",
+    "nameEn": "Khon Kaen",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "บึงแก่นนคร",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B9%8C%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%9A%E0%B8%B6%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%88%E0%B8%99%E0%B8%99%E0%B8%84%E0%B8%A3.jpg/500px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B9%8C%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%9A%E0%B8%B6%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%88%E0%B8%99%E0%B8%99%E0%B8%84%E0%B8%A3.jpg"
+      },
+      {
+        "title": "วัดหนองแวง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Wat_Nong_Waeng_Mueang_Kao.jpg/500px-Wat_Nong_Waeng_Mueang_Kao.jpg"
+      },
+      {
+        "title": "ยูเนสโกไดโนเสาร์",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Museum_Dinosaur_KK.jpg/500px-Museum_Dinosaur_KK.jpg"
+      },
+      {
+        "title": "ถนนคนเดิน",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B2%E0%B8%99_%E0%B8%96%E0%B8%99%E0%B8%99%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%99_Chiang_Khan_Walking_Street_-_panoramio_%281%29.jpg"
+      }
+    ],
+    "foods": [
+      "ลาบ",
+      "ส้มตำ",
+      "ไส้กรอกอีสาน"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ศูนย์กลางอีสาน สบายๆ และอาหารเผ็ดร้อน",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Phra_That_Kham_Kaen_9102.jpg/500px-Phra_That_Kham_Kaen_9102.jpg"
+  },
+  {
+    "id": "chanthaburi",
+    "nameTh": "จันทบุรี",
+    "nameEn": "Chanthaburi",
+    "region": "east",
+    "highlights": [
+      {
+        "title": "โบสถ์แม่พระปฏิสนธินิรมล",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/%E0%B9%82%E0%B8%9A%E0%B8%AA%E0%B8%96%E0%B9%8C%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%AA%E0%B8%99%E0%B8%98%E0%B8%B4%E0%B8%99%E0%B8%B4%E0%B8%A3%E0%B8%A1%E0%B8%A5_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%281%29.jpg/500px-%E0%B9%82%E0%B8%9A%E0%B8%AA%E0%B8%96%E0%B9%8C%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%AA%E0%B8%99%E0%B8%98%E0%B8%B4%E0%B8%99%E0%B8%B4%E0%B8%A3%E0%B8%A1%E0%B8%A5_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%281%29.jpg"
+      },
+      {
+        "title": "น้ำตกพลิ้ว",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B9%89%E0%B8%A7.JPG/500px-%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B9%89%E0%B8%A7.JPG"
+      },
+      {
+        "title": "ชุมชนชายหาดแหลมสิงห์",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Laem_Sing_Lighthouse_2023-6.jpg"
+      }
+    ],
+    "foods": [
+      "ซีฟู้ด",
+      "ผลไม้ตามฤดูกาล",
+      "น้ำพริก"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–เม.ย.",
+    "vibe": "จันทบุรี — อ่าวไทยฝั่งตะวันออก หาดใกล้กรุงและผลไม้หวาน",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%99%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%9E%E0%B8%8D%E0%B8%B2_%E0%B8%88.%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5.jpg/500px-%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%99%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%9E%E0%B8%8D%E0%B8%B2_%E0%B8%88.%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5.jpg"
+  },
+  {
+    "id": "chachoengsao",
+    "nameTh": "ฉะเชิงเทรา",
+    "nameEn": "Chachoengsao",
+    "region": "east",
+    "highlights": [
+      {
+        "title": "วัดโสธรวรารามวรวิหาร",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Wat_Sothon_Wararam_Woraviharn_in_Chachoengsao%2C_Thailand.jpg/500px-Wat_Sothon_Wararam_Woraviharn_in_Chachoengsao%2C_Thailand.jpg"
+      },
+      {
+        "title": "ตลาดบ้านใหม่",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Sotorn01.jpg/500px-Sotorn01.jpg"
+      },
+      {
+        "title": "บางปะกง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Thanon_Debaratna_in_2023_-_2.jpg/500px-Thanon_Debaratna_in_2023_-_2.jpg"
+      }
+    ],
+    "foods": [
+      "ซีฟู้ด",
+      "ผลไม้ตามฤดูกาล",
+      "น้ำพริก"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–เม.ย.",
+    "vibe": "ฉะเชิงเทรา — อ่าวไทยฝั่งตะวันออก หาดใกล้กรุงและผลไม้หวาน",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%82%E0%B8%AA%E0%B8%98%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A33.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%82%E0%B8%AA%E0%B8%98%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A33.jpg"
+  },
+  {
+    "id": "chon-buri",
+    "nameTh": "ชลบุรี",
+    "nameEn": "Chon Buri",
+    "region": "east",
+    "highlights": [
+      {
+        "title": "พัทยา",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Montage_Pattaya.jpg"
+      },
+      {
+        "title": "เกาะล้าน",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B8%95%E0%B8%B2%E0%B9%81%E0%B8%AB%E0%B8%A7%E0%B8%99_%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%99_%E0%B8%9E%E0%B8%B1%E0%B8%97%E0%B8%A2%E0%B8%B2_-_panoramio.jpg/500px-%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B8%95%E0%B8%B2%E0%B9%81%E0%B8%AB%E0%B8%A7%E0%B8%99_%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%99_%E0%B8%9E%E0%B8%B1%E0%B8%97%E0%B8%A2%E0%B8%B2_-_panoramio.jpg"
+      },
+      {
+        "title": "บางแสน",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bang_saen_lang_beach.jpg/500px-Bang_saen_lang_beach.jpg"
+      },
+      {
+        "title": "ศรีราชา",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Koh_Loi.jpg/500px-Koh_Loi.jpg"
+      }
+    ],
+    "foods": [
+      "หอยนางรม",
+      "ซีฟู้ดพัทยา",
+      "มะม่วงน้ำดอกไม้"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–เม.ย.",
+    "vibe": "ชายฝั่งอ่าวไทยใกล้กรุง หาดและเกาะวันเดียว",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Central_Pattaya_and_beach_at_sunset_in_2017.jpg/500px-Central_Pattaya_and_beach_at_sunset_in_2017.jpg"
+  },
+  {
+    "id": "chai-nat",
+    "nameTh": "ชัยนาท",
+    "nameEn": "Chai Nat",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "เขื่อนเจ้าพระยา",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Chaophraya_Staudamm_2.jpg"
+      },
+      {
+        "title": "สวนนกชัยนาท",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/View_on_the_Bird_Park_of_Chainat.JPG/500px-View_on_the_Bird_Park_of_Chainat.JPG"
+      },
+      {
+        "title": "วัดปากคลองมะขามเฒ่า",
+        "image": "https://live.staticflickr.com/3055/2415619723_fbecf499f6.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ชัยนาท — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Wat_Pak_Klong_MAKHAMTAO_03.jpg/500px-Wat_Pak_Klong_MAKHAMTAO_03.jpg"
+  },
+  {
+    "id": "chaiyaphum",
+    "nameTh": "ชัยภูมิ",
+    "nameEn": "Chaiyaphum",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "อุทยานแห่งชาติป่าหินงาม",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Pahin02.jpg/500px-Pahin02.jpg"
+      },
+      {
+        "title": "ทุ่งดอกกระเจียว",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/%E0%B8%97%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B8%A2%E0%B8%A7.jpg/500px-%E0%B8%97%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B8%A2%E0%B8%A7.jpg"
+      },
+      {
+        "title": "น้ำตกตาดโตน",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%95%E0%B8%B2%E0%B8%94%E0%B9%82%E0%B8%95%E0%B8%99_%E0%B8%88.%E0%B8%8A%E0%B8%B1%E0%B8%A2%E0%B8%A0%E0%B8%B9%E0%B8%A1%E0%B8%B4_01.jpg/500px-%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%95%E0%B8%B2%E0%B8%94%E0%B9%82%E0%B8%95%E0%B8%99_%E0%B8%88.%E0%B8%8A%E0%B8%B1%E0%B8%A2%E0%B8%A0%E0%B8%B9%E0%B8%A1%E0%B8%B4_01.jpg"
+      }
+    ],
+    "foods": [
+      "ส้มตำ",
+      "ลาบ",
+      "ไก่ย่าง"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ชัยภูมิ — ใจกว้างแบบอีสาน อาหารรสจัด และท้องทุ่งกว้าง",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/1/13/Chaiyaphum_City_Hall.jpg"
+  },
+  {
+    "id": "chumphon",
+    "nameTh": "ชุมพร",
+    "nameEn": "Chumphon",
+    "region": "south",
+    "highlights": [
+      {
+        "title": "หาดทรายรี",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B8%AF_%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B8%97%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B5_%28%E0%B8%9B%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%A3%29_-_panoramio.jpg"
+      },
+      {
+        "title": "เกาะเต่าเส้นทางชุมพร",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ferry_to_Koh_Tao_from_Chumporn_-_panoramio.jpg/500px-Ferry_to_Koh_Tao_from_Chumporn_-_panoramio.jpg"
+      },
+      {
+        "title": "สะพานมอญชุมพร",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Mon-bridge_Sangkhlaburi.JPG"
+      }
+    ],
+    "foods": [
+      "แกงไตปลา",
+      "โรตี",
+      "ขนมจีนน้ำยา"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "ม.ค.–เม.ย.",
+    "vibe": "ชุมพร — ทะเลสองฝั่ง เครื่องเทศ และจังหวะชีวิตสายใต้",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Sairee_Beach_-_panoramio.jpg/500px-Sairee_Beach_-_panoramio.jpg"
+  },
+  {
+    "id": "trang",
+    "nameTh": "ตรัง",
+    "nameEn": "Trang",
+    "region": "south",
+    "highlights": [
+      {
+        "title": "เกาะมุก",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/2016_Prowincja_Trang%2C_Ko_Muk_%2801%29.jpg"
+      },
+      {
+        "title": "ถ้ำเลเขากอบ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Stalagmites_and_Stalactites_From_Various_Caves_In_Trang.jpg/500px-Stalagmites_and_Stalactites_From_Various_Caves_In_Trang.jpg"
+      },
+      {
+        "title": "หาดปากเมง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Pakmeng_Beach_01.jpg/500px-Pakmeng_Beach_01.jpg"
+      }
+    ],
+    "foods": [
+      "แกงไตปลา",
+      "โรตี",
+      "ขนมจีนน้ำยา"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "ม.ค.–เม.ย.",
+    "vibe": "ตรัง — ทะเลสองฝั่ง เครื่องเทศ และจังหวะชีวิตสายใต้",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/LaoLiangPhi.jpg/500px-LaoLiangPhi.jpg"
+  },
+  {
+    "id": "trat",
+    "nameTh": "ตราด",
+    "nameEn": "Trat",
+    "region": "east",
+    "highlights": [
+      {
+        "title": "เกาะช้าง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Infinity_pools_at_Klong_Prao_Beach%2C_Ko_Chang%2C_Thailand.jpg/500px-Infinity_pools_at_Klong_Prao_Beach%2C_Ko_Chang%2C_Thailand.jpg"
+      },
+      {
+        "title": "เกาะกูด",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Koh_Kut%2C_Thailand%2C_Palm_trees%2C_Lagoon.jpg/500px-Koh_Kut%2C_Thailand%2C_Palm_trees%2C_Lagoon.jpg"
+      },
+      {
+        "title": "ตลาดเก่าระนองตราด",
+        "image": "https://live.staticflickr.com/4039/4298441674_c3115e928d_b.jpg"
+      },
+      {
+        "title": "น้ำตกคลองพลู",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/1045_%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%A5%E0%B8%B9_%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87.jpg/500px-1045_%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%A5%E0%B8%B9_%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87.jpg"
+      }
+    ],
+    "foods": [
+      "ซีฟู้ด",
+      "ทุเรียน",
+      "น้ำพริก"
+    ],
+    "daysSuggested": 4,
+    "bestTime": "พ.ย.–เม.ย.",
+    "vibe": "หมู่เกาะตะวันออกที่ยังเงียบสงบ",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kohmak.jpg/500px-Kohmak.jpg"
+  },
+  {
+    "id": "tak",
+    "nameTh": "ตาก",
+    "nameEn": "Tak",
+    "region": "west",
+    "highlights": [
+      {
+        "title": "อุทยานแห่งชาติแม่เมย",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%AB%E0%B8%A1%E0%B8%AD%E0%B8%81_%E0%B8%A1%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B9%E0%B8%9A%E0%B8%B2%E0%B9%83%E0%B8%AA_%E0%B8%AD%E0%B8%8A_%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A1%E0%B8%A2.jpg/500px-%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%AB%E0%B8%A1%E0%B8%AD%E0%B8%81_%E0%B8%A1%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B9%E0%B8%9A%E0%B8%B2%E0%B9%83%E0%B8%AA_%E0%B8%AD%E0%B8%8A_%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A1%E0%B8%A2.jpg"
+      },
+      {
+        "title": "เขื่อนภูมิพล",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Bhumibol_dam_front.jpg/500px-Bhumibol_dam_front.jpg"
+      },
+      {
+        "title": "ด่านเจดีย์สามองค์ฝั่งตาก",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Three_Pagodas_Pass_Myanmar_border_sign.jpg"
+      }
+    ],
+    "foods": [
+      "ปลาแม่น้ำ",
+      "ผลไม้สวน",
+      "อาหารพื้นถิ่น"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ตาก — ป่าเขาตะวันตก น้ำตก และเส้นทางประวัติศาสตร์",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bhumibol_Dam_10.jpg/500px-Bhumibol_Dam_10.jpg"
+  },
+  {
+    "id": "nakhon-nayok",
+    "nameTh": "นครนายก",
+    "nameEn": "Nakhon Nayok",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "น้ำตกสาริกา",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2.jpg"
+      },
+      {
+        "title": "อุทยานแห่งชาติเขาชะเมา-เขาวงใกล้เคียง",
+        "image": "https://live.staticflickr.com/5809/30019398583_9f7fb2fff5_b.jpg"
+      },
+      {
+        "title": "วัดพระอะระหัง",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Nakhon_Nayok_-_Wat_Maniwong_Temple_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%93%E0%B8%B5%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C_%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81_%E0%B8%A0%E0%B8%B2%E0%B8%9E_14.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "นครนายก — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Nakhon_Nayok_-_Wat_Udom_Thani_-_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%B8%E0%B8%94%E0%B8%A1%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5_%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81_-_%E0%B8%A0%E0%B8%B2%E0%B8%9E_01.jpg/500px-Nakhon_Nayok_-_Wat_Udom_Thani_-_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%B8%E0%B8%94%E0%B8%A1%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5_%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81_-_%E0%B8%A0%E0%B8%B2%E0%B8%9E_01.jpg"
+  },
+  {
+    "id": "nakhon-pathom",
+    "nameTh": "นครปฐม",
+    "nameEn": "Nakhon Pathom",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "พระปฐมเจดีย์",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9B%E0%B8%90%E0%B8%A1%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%97%E0%B8%B4%E0%B8%A8%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD.jpg/500px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9B%E0%B8%90%E0%B8%A1%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%97%E0%B8%B4%E0%B8%A8%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD.jpg"
+      },
+      {
+        "title": "ตลาดน้ำดอนหวาย",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Talat_Nam_Don_Wai_5336.JPG/500px-Talat_Nam_Don_Wai_5336.JPG"
+      },
+      {
+        "title": "พิพิธภัณฑ์เปิดบ้านขนมไทย",
+        "image": "https://live.staticflickr.com/4805/45655377475_01960bb676_b.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "นครปฐม — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/KAI_3682.jpg/500px-KAI_3682.jpg"
+  },
+  {
+    "id": "nakhon-phanom",
+    "nameTh": "นครพนม",
+    "nameEn": "Nakhon Phanom",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "พระธาตุพนม",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A1_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A1%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg/500px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A1_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A1%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg"
+      },
+      {
+        "title": "หาดทรายใต้โขง",
+        "image": "https://live.staticflickr.com/2586/4065682476_7733a1043d_b.jpg"
+      },
+      {
+        "title": "วัดโอกาสศรีบัวบาน",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%89%E0%B8%A5%E0%B8%AD%E0%B8%8725%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A8%E0%B8%95%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%A9.jpg/500px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%89%E0%B8%A5%E0%B8%AD%E0%B8%8725%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A8%E0%B8%95%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%A9.jpg"
+      }
+    ],
+    "foods": [
+      "ส้มตำ",
+      "ลาบ",
+      "ไก่ย่าง"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "นครพนม — ใจกว้างแบบอีสาน อาหารรสจัด และท้องทุ่งกว้าง",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mekong_River_in_Nakhon_Phanom.jpg"
+  },
+  {
+    "id": "nakhon-ratchasima",
+    "nameTh": "นครราชสีมา",
+    "nameEn": "Nakhon Ratchasima",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "เขาใหญ่",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Khao_Yai%2C_Thailand%2C_Tropical_grasslands.jpg/500px-Khao_Yai%2C_Thailand%2C_Tropical_grasslands.jpg"
+      },
+      {
+        "title": "ปราสาทพนมวัน",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Phnom-Wan-001.jpg/500px-Phnom-Wan-001.jpg"
+      },
+      {
+        "title": "ถนนคนเดินโคราช",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/2019_02_Suki_street_food_Korat_01.jpg"
+      },
+      {
+        "title": "ฟาร์มโชคชัย",
+        "image": "https://live.staticflickr.com/8581/16691187075_3635666c9b_b.jpg"
+      }
+    ],
+    "foods": [
+      "ส้มตำโคราช",
+      "ไก่ย่าง",
+      "หมี่โคราช"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ประตูอีสาน เขาใหญ่และเมืองใหญ่ใจกลางแผ่นดิน",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Phimai_%28III%29.jpg/500px-Phimai_%28III%29.jpg"
+  },
+  {
+    "id": "nakhon-si-thammarat",
+    "nameTh": "นครศรีธรรมราช",
+    "nameEn": "Nakhon Si Thammarat",
+    "region": "south",
+    "highlights": [
+      {
+        "title": "วัดพระมหาธาตุ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg"
+      },
+      {
+        "title": "หาดขนอม",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Hat_Khanom%E2%80%93Mu_Ko_Thale_Tai_Viewpoint.jpg/500px-Hat_Khanom%E2%80%93Mu_Ko_Thale_Tai_Viewpoint.jpg"
+      },
+      {
+        "title": "เขานัน",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Veil_of_Khao_Nan_%E0%B8%A1%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%99%E0%B8%B1%E0%B8%99.jpg/500px-Veil_of_Khao_Nan_%E0%B8%A1%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%99%E0%B8%B1%E0%B8%99.jpg"
+      }
+    ],
+    "foods": [
+      "แกงไตปลา",
+      "โรตี",
+      "ขนมจีนน้ำยา"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "ม.ค.–เม.ย.",
+    "vibe": "นครศรีธรรมราช — ทะเลสองฝั่ง เครื่องเทศ และจังหวะชีวิตสายใต้",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Nakhon_Si_Thammarat_city_wall.jpg/500px-Nakhon_Si_Thammarat_city_wall.jpg"
+  },
+  {
+    "id": "nakhon-sawan",
+    "nameTh": "นครสวรรค์",
+    "nameEn": "Nakhon Sawan",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "บึงบอระเพ็ด",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Fishing_on_Bueng_Boraphet.jpg/500px-Fishing_on_Bueng_Boraphet.jpg"
+      },
+      {
+        "title": "เขาเขียว",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Khao_Khiao_Open_Zoo_relief_and_writing_outside_2009.jpg/500px-Khao_Khiao_Open_Zoo_relief_and_writing_outside_2009.jpg"
+      },
+      {
+        "title": "วัดฉิมพลี",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%8A%E0%B8%B1%E0%B8%A2%E0%B8%89%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%B5_03.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%8A%E0%B8%B1%E0%B8%A2%E0%B8%89%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%B5_03.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "นครสวรรค์ — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Wat_Khao_Khok_Phen_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B9%82%E0%B8%84%E0%B8%81%E0%B9%80%E0%B8%9C%E0%B9%88%E0%B8%99_-_panoramio_-_CHAMRAT_CHAROENKHET_%2810%29.jpg/500px-Wat_Khao_Khok_Phen_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B9%82%E0%B8%84%E0%B8%81%E0%B9%80%E0%B8%9C%E0%B9%88%E0%B8%99_-_panoramio_-_CHAMRAT_CHAROENKHET_%2810%29.jpg"
+  },
+  {
+    "id": "nonthaburi",
+    "nameTh": "นนทบุรี",
+    "nameEn": "Nonthaburi",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "วัดชมงคลนิมิตร",
+        "image": "https://live.staticflickr.com/1545/24150812313_42bd892842_b.jpg"
+      },
+      {
+        "title": "เกาะเกร็ด",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Kho-kret-Thailand.JPG/500px-Kho-kret-Thailand.JPG"
+      },
+      {
+        "title": "ตลาดนนทบุรี",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Nonthaburi_Province_Flag-map.png/500px-Nonthaburi_Province_Flag-map.png"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "นนทบุรี — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Wat_Poramaiyikawas_Worawihan.jpg/500px-Wat_Poramaiyikawas_Worawihan.jpg"
+  },
+  {
+    "id": "narathiwat",
+    "nameTh": "นราธิวาส",
+    "nameEn": "Narathiwat",
+    "region": "south",
+    "highlights": [
+      {
+        "title": "ชายหาดนราทัศน์",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Narathiwat_Banner.jpg"
+      },
+      {
+        "title": "วัดชลธาราสิงเห",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%8A%E0%B8%A5%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B9%80%E0%B8%AB.jpg"
+      },
+      {
+        "title": "ปาจมูโต๊ะ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Koh_Mak_%28island%29%2C_Thailand%2C_Palms_on_the_beach.jpg/500px-Koh_Mak_%28island%29%2C_Thailand%2C_Palms_on_the_beach.jpg"
+      }
+    ],
+    "foods": [
+      "แกงไตปลา",
+      "โรตี",
+      "ขนมจีนน้ำยา"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "ม.ค.–เม.ย.",
+    "vibe": "นราธิวาส — ทะเลสองฝั่ง เครื่องเทศ และจังหวะชีวิตสายใต้",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B0%E0%B9%82%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%99%E0%B8%B2%E0%B8%B0_%28%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94_300_%E0%B8%9B%E0%B8%B5%29.jpg/500px-%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B0%E0%B9%82%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%99%E0%B8%B2%E0%B8%B0_%28%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94_300_%E0%B8%9B%E0%B8%B5%29.jpg"
+  },
+  {
+    "id": "nan",
+    "nameTh": "น่าน",
+    "nameEn": "Nan",
+    "region": "north",
+    "highlights": [
+      {
+        "title": "วัดภูมินทร์",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A0%E0%B8%B9%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C-2.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A0%E0%B8%B9%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C-2.jpg"
+      },
+      {
+        "title": "วัดพระธาตุแช่แห้ง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%282020%29_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B9%81%E0%B8%8A%E0%B9%88%E0%B9%81%E0%B8%AB%E0%B9%89%E0%B8%87_%E0%B8%AD.%E0%B8%A0%E0%B8%B9%E0%B9%80%E0%B8%9E%E0%B8%B5%E0%B8%A2%E0%B8%87_%E0%B8%88.%E0%B8%99%E0%B9%88%E0%B8%B2%E0%B8%99_%284%29.jpg/500px-%282020%29_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B9%81%E0%B8%8A%E0%B9%88%E0%B9%81%E0%B8%AB%E0%B9%89%E0%B8%87_%E0%B8%AD.%E0%B8%A0%E0%B8%B9%E0%B9%80%E0%B8%9E%E0%B8%B5%E0%B8%A2%E0%B8%87_%E0%B8%88.%E0%B8%99%E0%B9%88%E0%B8%B2%E0%B8%99_%284%29.jpg"
+      },
+      {
+        "title": "ดอยเสมอด",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Mountain_landscape_at_Doi_Samer_Dao%2C_Si_Nan_National_Park%2C_Thailand.jpg"
+      }
+    ],
+    "foods": [
+      "ข้าวซอย",
+      "น้ำพริกหนุ่ม",
+      "ชา/กาแฟดอย"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "น่าน — อากาศเย็น ขุนเขา และวัฒนธรรมล้านนา",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/NAN_PROVINCE_MONTAGES.jpg/500px-NAN_PROVINCE_MONTAGES.jpg"
+  },
+  {
+    "id": "bueng-kan",
+    "nameTh": "บึงกาฬ",
+    "nameEn": "Bueng Kan",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "ภูลังกา",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Phu_Langka_Phayao_%E0%B8%A0%E0%B8%B9%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%B2_%E0%B8%9E%E0%B8%B0%E0%B9%80%E0%B8%A2%E0%B8%B2_01.jpg"
+      },
+      {
+        "title": "วัดอาฮง",
+        "image": "https://www.watportal.com/th/file/get/file/20181224848e10451bdcebf4e0d12638c0fd6cc0135441.jpg"
+      },
+      {
+        "title": "โขงเชียงคานฝั่งบึงกาฬ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Pak_Khat%2C_Pak_Khat_District%2C_Bueng_Kan_38220%2C_Thailand_-_panoramio.jpg/500px-Pak_Khat%2C_Pak_Khat_District%2C_Bueng_Kan_38220%2C_Thailand_-_panoramio.jpg"
+      }
+    ],
+    "foods": [
+      "ส้มตำ",
+      "ลาบ",
+      "ไก่ย่าง"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "บึงกาฬ — ใจกว้างแบบอีสาน อาหารรสจัด และท้องทุ่งกว้าง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/What_phu_tok_from_bottom.JPG/500px-What_phu_tok_from_bottom.JPG"
+  },
+  {
+    "id": "buri-ram",
+    "nameTh": "บุรีรัมย์",
+    "nameEn": "Buri Ram",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "ปราสาทหินพนมรุ้ง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B8%A3%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B8%A1%E0%B8%A3%E0%B8%B8%E0%B9%89%E0%B8%87IDSC_0827.jpg/500px-%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B8%A3%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B8%A1%E0%B8%A3%E0%B8%B8%E0%B9%89%E0%B8%87IDSC_0827.jpg"
+      },
+      {
+        "title": "ปราสาทเมืองต่ำ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B9%88%E0%B8%B3_4.JPG/500px-%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B9%88%E0%B8%B3_4.JPG"
+      },
+      {
+        "title": "ช้างบุรีรัมย์",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B9%88%E0%B8%B2_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%A1%E0%B8%A2%E0%B9%8C_Chang_Arena%2CBuriram%2CThailand_%288%29.jpg/500px-%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B9%88%E0%B8%B2_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%A1%E0%B8%A2%E0%B9%8C_Chang_Arena%2CBuriram%2CThailand_%288%29.jpg"
+      }
+    ],
+    "foods": [
+      "ส้มตำ",
+      "ลาบ",
+      "ไก่ย่าง"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "บุรีรัมย์ — ใจกว้างแบบอีสาน อาหารรสจัด และท้องทุ่งกว้าง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Panomroong_Castle%2C_Buriram%2C_Thailand.jpg/500px-Panomroong_Castle%2C_Buriram%2C_Thailand.jpg"
+  },
+  {
+    "id": "pathum-thani",
+    "nameTh": "ปทุมธานี",
+    "nameEn": "Pathum Thani",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "ตลาดไท",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Minebus_EV_Bus_39_%28Talaad_Thai_Line%29.jpg/500px-Minebus_EV_Bus_39_%28Talaad_Thai_Line%29.jpg"
+      },
+      {
+        "title": "วัดโบสถ์",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99_%E0%B8%A7%E0%B8%B1%E0%B8%94_%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99.jpg/500px-%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99_%E0%B8%A7%E0%B8%B1%E0%B8%94_%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99.jpg"
+      },
+      {
+        "title": "พิพิธภัณฑ์วิทยาศาสตร์แห่งชาติ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/National_Science_Museum_Cube_Building%2C_Pathum_Thani%2C_Thailand_%28125%29.jpg/500px-National_Science_Museum_Cube_Building%2C_Pathum_Thani%2C_Thailand_%28125%29.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ปทุมธานี — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/D85_3734_%E0%B8%AD%E0%B8%99%E0%B8%B8%E0%B8%AA%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4_The_National_Memorial_of_Thailand_Photographed_by_Trisorn_Triboon_%2830%29.jpg/500px-D85_3734_%E0%B8%AD%E0%B8%99%E0%B8%B8%E0%B8%AA%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4_The_National_Memorial_of_Thailand_Photographed_by_Trisorn_Triboon_%2830%29.jpg"
+  },
+  {
+    "id": "prachuap-khiri-khan",
+    "nameTh": "ประจวบคีรีขันธ์",
+    "nameEn": "Prachuap Khiri Khan",
+    "region": "west",
+    "highlights": [
+      {
+        "title": "หาดวอนนภาหัวหิน",
+        "image": "https://live.staticflickr.com/429/18121233089_2a0f1751aa_b.jpg"
+      },
+      {
+        "title": "อุทยานแห่งชาติเขาสามร้อยยอด",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Cyrtodactylus_samroiyot%2C_Sam_Roi_Yot_bent-toed_gecko_-_Khao_Sam_Roi_Yot_National_Park_%2835827992064%29.jpg/500px-Cyrtodactylus_samroiyot%2C_Sam_Roi_Yot_bent-toed_gecko_-_Khao_Sam_Roi_Yot_National_Park_%2835827992064%29.jpg"
+      },
+      {
+        "title": "อ่าวมะนาว",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Manaw_Panorama1.jpg/500px-Manaw_Panorama1.jpg"
+      }
+    ],
+    "foods": [
+      "ปลาแม่น้ำ",
+      "ผลไม้สวน",
+      "อาหารพื้นถิ่น"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ประจวบคีรีขันธ์ — ป่าเขาตะวันตก น้ำตก และเส้นทางประวัติศาสตร์",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/01-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%99%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%84%E0%B8%B9%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A4%E0%B8%AB%E0%B8%B2%E0%B8%AA%E0%B8%99%E0%B9%8C.jpg/500px-01-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%99%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%84%E0%B8%B9%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A4%E0%B8%AB%E0%B8%B2%E0%B8%AA%E0%B8%99%E0%B9%8C.jpg"
+  },
+  {
+    "id": "prachin-buri",
+    "nameTh": "ปราจีนบุรี",
+    "nameEn": "Prachin Buri",
+    "region": "east",
+    "highlights": [
+      {
+        "title": "อุทยานแห่งชาติเขาใหญ่ฝั่งปราจีน",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Luscinia_cyane_-_Khao_Yai.jpg/500px-Luscinia_cyane_-_Khao_Yai.jpg"
+      },
+      {
+        "title": "วัดแก้วพิจิตร",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7%E0%B8%9E%E0%B8%B4%E0%B8%88%E0%B8%B4%E0%B8%95%E0%B8%A3_1.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7%E0%B8%9E%E0%B8%B4%E0%B8%88%E0%B8%B4%E0%B8%95%E0%B8%A3_1.jpg"
+      },
+      {
+        "title": "ปราสาทศรีมโหสถ",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Sa_Kaeo%2C_Si_Mahosot_%28I%29.jpg"
+      }
+    ],
+    "foods": [
+      "ซีฟู้ด",
+      "ผลไม้ตามฤดูกาล",
+      "น้ำพริก"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–เม.ย.",
+    "vibe": "ปราจีนบุรี — อ่าวไทยฝั่งตะวันออก หาดใกล้กรุงและผลไม้หวาน",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Abhaibhubejhr_01.jpg/500px-Abhaibhubejhr_01.jpg"
+  },
+  {
+    "id": "pattani",
+    "nameTh": "ปัตตานี",
+    "nameEn": "Pattani",
+    "region": "south",
+    "highlights": [
+      {
+        "title": "มัสยิดกรือเซะ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E0%B8%81%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%8B%E0%B8%B0.jpg/500px-%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E0%B8%81%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%8B%E0%B8%B0.jpg"
+      },
+      {
+        "title": "ชายหาดตะโละกาโปร์",
+        "image": "https://live.staticflickr.com/6142/5919375862_87a07f8181_b.jpg"
+      },
+      {
+        "title": "พิพิธภัณฑ์เมืองปัตตานี",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Aplosonyx_robinsoni_%28Jacoby%2C_1905%29%3B_Syntype%3B_NHMUK015014023%3B_Dorsal_habitus.jpg"
+      }
+    ],
+    "foods": [
+      "แกงไตปลา",
+      "โรตี",
+      "ขนมจีนน้ำยา"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "ม.ค.–เม.ย.",
+    "vibe": "ปัตตานี — ทะเลสองฝั่ง เครื่องเทศ และจังหวะชีวิตสายใต้",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Wat_Chang_Hai_im_2018.jpg"
+  },
+  {
+    "id": "phra-nakhon-si-ayutthaya",
+    "nameTh": "พระนครศรีอยุธยา",
+    "nameEn": "Phra Nakhon Si Ayutthaya",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "วัดมหาธาตุ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A2%E0%B8%B8%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A3%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%A4%E0%B8%A9%E0%B8%8E%E0%B8%B4%E0%B9%8C.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A2%E0%B8%B8%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A3%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%A4%E0%B8%A9%E0%B8%8E%E0%B8%B4%E0%B9%8C.jpg"
+      },
+      {
+        "title": "วัดพระศรีสรรเพชญ์",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Three_Chedis_of_Wat_Phra_Si_Sanphet_20231230_%28II%29.jpg/500px-Three_Chedis_of_Wat_Phra_Si_Sanphet_20231230_%28II%29.jpg"
+      },
+      {
+        "title": "ล่องเรือรอบเกาะเมือง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Ayutthaya_ferry.JPG/500px-Ayutthaya_ferry.JPG"
+      },
+      {
+        "title": "ตลาดน้ำ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2_2018.jpg/500px-%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2_2018.jpg"
+      }
+    ],
+    "foods": [
+      "โรตีสายไหม",
+      "ก๋วยเตี๋ยวเรือ",
+      "ขนมไทยอยุธยา"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ซากปรักหักพังของราชธานีเก่าบนเกาะแม่น้ำ",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%8A%E0%B8%A2%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_4_%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%8A%E0%B8%A2%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_4_%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2.jpg"
+  },
+  {
+    "id": "phayao",
+    "nameTh": "พะเยา",
+    "nameEn": "Phayao",
+    "region": "north",
+    "highlights": [
+      {
+        "title": "กว๊านพะเยา",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sunset_at_Kwan_Phayao_%E0%B8%81%E0%B8%A7%E0%B9%8A%E0%B8%B2%E0%B8%99%E0%B8%9E%E0%B8%B0%E0%B9%80%E0%B8%A2%E0%B8%B2_%2825-12-2021%29_img_05.jpg/500px-Sunset_at_Kwan_Phayao_%E0%B8%81%E0%B8%A7%E0%B9%8A%E0%B8%B2%E0%B8%99%E0%B8%9E%E0%B8%B0%E0%B9%80%E0%B8%A2%E0%B8%B2_%2825-12-2021%29_img_05.jpg"
+      },
+      {
+        "title": "วัดศรีโคมคำ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B9%82%E0%B8%84%E0%B8%A1%E0%B8%84%E0%B8%B3%283%29.JPG/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B9%82%E0%B8%84%E0%B8%A1%E0%B8%84%E0%B8%B3%283%29.JPG"
+      },
+      {
+        "title": "ดอยหลวงพะเยา",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Phayao_-_Small_rowing_boat_moored_on_shores_of_Phayao_Lake_Jan_2024.jpg"
+      }
+    ],
+    "foods": [
+      "ข้าวซอย",
+      "น้ำพริกหนุ่ม",
+      "ชา/กาแฟดอย"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "พะเยา — อากาศเย็น ขุนเขา และวัฒนธรรมล้านนา",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/9/90/Phayao_phu_sang_waterfall.jpg"
+  },
+  {
+    "id": "phangnga",
+    "nameTh": "พังงา",
+    "nameEn": "Phangnga",
+    "region": "south",
+    "highlights": [
+      {
+        "title": "อ่าวพังงา",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Islets_in_Phang_Nga_Bay.jpg"
+      },
+      {
+        "title": "เกาะเจมส์บอนด์",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Isla_Tapu%2C_Phuket%2C_Tailandia%2C_2013-08-20%2C_DD_36.JPG/500px-Isla_Tapu%2C_Phuket%2C_Tailandia%2C_2013-08-20%2C_DD_36.JPG"
+      },
+      {
+        "title": "สุสานหอย",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Shell_Cemetery%2C_Krabi%2C_Thailand_SF0002.jpg/500px-Shell_Cemetery%2C_Krabi%2C_Thailand_SF0002.jpg"
+      }
+    ],
+    "foods": [
+      "แกงไตปลา",
+      "โรตี",
+      "ขนมจีนน้ำยา"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "ม.ค.–เม.ย.",
+    "vibe": "พังงา — ทะเลสองฝั่ง เครื่องเทศ และจังหวะชีวิตสายใต้",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Phang_Nga_Bay%2C_Karst_islands%2C_Thailand.jpg/500px-Phang_Nga_Bay%2C_Karst_islands%2C_Thailand.jpg"
+  },
+  {
+    "id": "phatthalung",
+    "nameTh": "พัทลุง",
+    "nameEn": "Phatthalung",
+    "region": "south",
+    "highlights": [
+      {
+        "title": "ทะเลน้อย",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Thale_Noi_Non-Hunting_Area.png"
+      },
+      {
+        "title": "ถ้ำทะลุ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B9%84%E0%B8%94%E0%B8%AD%E0%B8%B4%E0%B8%90_%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_13.JPG/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B9%84%E0%B8%94%E0%B8%AD%E0%B8%B4%E0%B8%90_%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_13.JPG"
+      },
+      {
+        "title": "เขาอกทะลุ",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Khao_Ok_Thalu.jpg"
+      }
+    ],
+    "foods": [
+      "แกงไตปลา",
+      "โรตี",
+      "ขนมจีนน้ำยา"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "ม.ค.–เม.ย.",
+    "vibe": "พัทลุง — ทะเลสองฝั่ง เครื่องเทศ และจังหวะชีวิตสายใต้",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/%E0%B8%A1%E0%B8%B2%E0%B8%86%E0%B8%B0%E0%B8%9A%E0%B8%B9%E0%B8%8A%E0%B8%B2%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%9C%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%B6%E0%B9%89%E0%B8%99%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7.jpg/500px-%E0%B8%A1%E0%B8%B2%E0%B8%86%E0%B8%B0%E0%B8%9A%E0%B8%B9%E0%B8%8A%E0%B8%B2%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%9C%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%B6%E0%B9%89%E0%B8%99%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7.jpg"
+  },
+  {
+    "id": "phichit",
+    "nameTh": "พิจิตร",
+    "nameEn": "Phichit",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "บึงสีไฟ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Skulptur_Riesenkrokodil_Pichit_Thailand.jpg/500px-Skulptur_Riesenkrokodil_Pichit_Thailand.jpg"
+      },
+      {
+        "title": "วัดท่าหลวง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B8%9E%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87.jpg/500px-%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B8%9E%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87.jpg"
+      },
+      {
+        "title": "สวนสาธารณะเฉลิมพระเกียรติ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%89%E0%B8%A5%E0%B8%B4%E0%B8%A1%E0%B8%AF_%E0%B8%97%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%97%E0%B8%A3%E0%B8%B2%E0%B8%A24.jpg/500px-%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%89%E0%B8%A5%E0%B8%B4%E0%B8%A1%E0%B8%AF_%E0%B8%97%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%97%E0%B8%A3%E0%B8%B2%E0%B8%A24.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "พิจิตร — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Wat_Pho_Prathap_Chang_07.jpg/500px-Wat_Pho_Prathap_Chang_07.jpg"
+  },
+  {
+    "id": "phitsanulok",
+    "nameTh": "พิษณุโลก",
+    "nameEn": "Phitsanulok",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "วัดพระศรีรัตนมหาธาตุ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Wat_Phra_Si_Rattana_Mahathat%2C_Phitsanulok_%28I%29.jpg/500px-Wat_Phra_Si_Rattana_Mahathat%2C_Phitsanulok_%28I%29.jpg"
+      },
+      {
+        "title": "น้ำตกชาติตระการ",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Thailand_880.jpg"
+      },
+      {
+        "title": "เขื่อนสิริกิติ์ใกล้พิษณุโลก",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Ferry_Sirikit_Dam_Nan_river_2014_a.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "พิษณุโลก — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Phra_Phuttha_Chinnarat_%28II%29.jpg/500px-Phra_Phuttha_Chinnarat_%28II%29.jpg"
+  },
+  {
+    "id": "phuket",
+    "nameTh": "ภูเก็ต",
+    "nameEn": "Phuket",
+    "region": "south",
+    "highlights": [
+      {
+        "title": "หาดป่าตอง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Palm_tree_at_dawn%2C_Patong_beach.jpg/500px-Palm_tree_at_dawn%2C_Patong_beach.jpg"
+      },
+      {
+        "title": "โปรเมนนาดเก่า",
+        "image": "https://live.staticflickr.com/403/19605226693_284897c778_b.jpg"
+      },
+      {
+        "title": "แหลมพรหมเทพ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Laem_Phromthep_in_Phuket_%285733622568%29.jpg/500px-Laem_Phromthep_in_Phuket_%285733622568%29.jpg"
+      },
+      {
+        "title": "เกาะราชา",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Saab_toi_ko_raya.jpg/500px-Saab_toi_ko_raya.jpg"
+      }
+    ],
+    "foods": [
+      "หมี่หุ้นภูเก็ต",
+      "ต้มยำทะเล",
+      "โรตี"
+    ],
+    "daysSuggested": 4,
+    "bestTime": "พ.ย.–เม.ย.",
+    "vibe": "ทะเลอันดามัน หาดทราย และย่านเก่าชิโน-โปรตุกีส",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Phuket_Thailand_Wat-Chalong-01.jpg/500px-Phuket_Thailand_Wat-Chalong-01.jpg"
+  },
+  {
+    "id": "maha-sarakham",
+    "nameTh": "มหาสารคาม",
+    "nameEn": "Maha Sarakham",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "กู่สันตรัตน์",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Flag_of_Maha_Sarakham_Province.png"
+      },
+      {
+        "title": "บึงแก่นนครมหาสารคาม",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Phra_Mahathat_Kaen_Nakhon_9-st%C3%B6ckige_Stupa_bei_Khon_Kaen_Thailand.JPG"
+      },
+      {
+        "title": "วัดมหาชัย",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A5%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%8A%E0%B8%B1%E0%B8%A2%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%A5DSCF6816.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A5%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%8A%E0%B8%B1%E0%B8%A2%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%A5DSCF6816.jpg"
+      }
+    ],
+    "foods": [
+      "ส้มตำ",
+      "ลาบ",
+      "ไก่ย่าง"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "มหาสารคาม — ใจกว้างแบบอีสาน อาหารรสจัด และท้องทุ่งกว้าง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Wat_Photaram_in_Maha_Sarakham.jpg/500px-Wat_Photaram_in_Maha_Sarakham.jpg"
+  },
+  {
+    "id": "mukdahan",
+    "nameTh": "มุกดาหาร",
+    "nameEn": "Mukdahan",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "หอแก้วมุกดาหาร",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mukdahan_Haw_Kaew.JPG/500px-Mukdahan_Haw_Kaew.JPG"
+      },
+      {
+        "title": "ผาแต้มฝั่งมุกดาหาร",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Pha_taem_figures1.JPG/500px-Pha_taem_figures1.JPG"
+      },
+      {
+        "title": "ตลาดอินโดจีน",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%82%E0%B8%94%E0%B8%88%E0%B8%B5%E0%B8%99_%28Indo_-_China_market%29_-_panoramio.jpg/500px-%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%82%E0%B8%94%E0%B8%88%E0%B8%B5%E0%B8%99_%28Indo_-_China_market%29_-_panoramio.jpg"
+      }
+    ],
+    "foods": [
+      "ส้มตำ",
+      "ลาบ",
+      "ไก่ย่าง"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "มุกดาหาร — ใจกว้างแบบอีสาน อาหารรสจัด และท้องทุ่งกว้าง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bang_Sai_Yai%2C_Mueang_Mukdahan_District%2C_Mukdahan%2C_Thailand_-_panoramio.jpg/500px-Bang_Sai_Yai%2C_Mueang_Mukdahan_District%2C_Mukdahan%2C_Thailand_-_panoramio.jpg"
+  },
+  {
+    "id": "yala",
+    "nameTh": "ยะลา",
+    "nameEn": "Yala",
+    "region": "south",
+    "highlights": [
+      {
+        "title": "เมืองเก่าเบตง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Betong_town_street.JPG/500px-Betong_town_street.JPG"
+      },
+      {
+        "title": "น้ำตกปุโรง",
+        "image": "https://live.staticflickr.com/571/22742684523_f1f367798b_b.jpg"
+      },
+      {
+        "title": "สวนสาธารณะหนองเนียง",
+        "image": "https://live.staticflickr.com/8658/16724832925_e96fb5a70d_b.jpg"
+      }
+    ],
+    "foods": [
+      "แกงไตปลา",
+      "โรตี",
+      "ขนมจีนน้ำยา"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "ม.ค.–เม.ย.",
+    "vibe": "ยะลา — ทะเลสองฝั่ง เครื่องเทศ และจังหวะชีวิตสายใต้",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/The_Sea_of_Mist_Ai_Yerweng%2C_Betong.jpg/500px-The_Sea_of_Mist_Ai_Yerweng%2C_Betong.jpg"
+  },
+  {
+    "id": "yasothon",
+    "nameTh": "ยโสธร",
+    "nameEn": "Yasothon",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "พระธาตุอานันท์",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Yasothon_Chedi_Wat_Singh_Tha_26.JPG"
+      },
+      {
+        "title": "ทุ่งศรีเมือง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87-2.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87-2.jpg"
+      },
+      {
+        "title": "พิพิธภัณฑ์พื้นบ้าน",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Bhuddha_Sutra_in_Thai-Khmer_Font.JPG/500px-Bhuddha_Sutra_in_Thai-Khmer_Font.JPG"
+      }
+    ],
+    "foods": [
+      "ส้มตำ",
+      "ลาบ",
+      "ไก่ย่าง"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ยโสธร — ใจกว้างแบบอีสาน อาหารรสจัด และท้องทุ่งกว้าง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Naga_Vimarn_Phaya_Thean_%28I%29.jpg/500px-Naga_Vimarn_Phaya_Thean_%28I%29.jpg"
+  },
+  {
+    "id": "ranong",
+    "nameTh": "ระนอง",
+    "nameEn": "Ranong",
+    "region": "south",
+    "highlights": [
+      {
+        "title": "พุน้ำร้อนรักษะวาริน",
+        "image": "https://live.staticflickr.com/7436/9802508513_a884793782_b.jpg"
+      },
+      {
+        "title": "เกาะช้างระนอง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Koh_Wai%2C_Thailand%2C_Mu_Ko_Chang_National_Park.jpg/500px-Koh_Wai%2C_Thailand%2C_Mu_Ko_Chang_National_Park.jpg"
+      },
+      {
+        "title": "สะพานปลา",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%A5%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E.jpg/500px-%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%A5%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E.jpg"
+      }
+    ],
+    "foods": [
+      "แกงไตปลา",
+      "โรตี",
+      "ขนมจีนน้ำยา"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "ม.ค.–เม.ย.",
+    "vibe": "ระนอง — ทะเลสองฝั่ง เครื่องเทศ และจังหวะชีวิตสายใต้",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Geyser_Hot_springs_Landmark_At_Raksawarin_Public_Park_in_Ranong%2C_Southern_Thailand_%2C_Hot_spring_for_relaxation.jpg/500px-Geyser_Hot_springs_Landmark_At_Raksawarin_Public_Park_in_Ranong%2C_Southern_Thailand_%2C_Hot_spring_for_relaxation.jpg"
+  },
+  {
+    "id": "rayong",
+    "nameTh": "ระยอง",
+    "nameEn": "Rayong",
+    "region": "east",
+    "highlights": [
+      {
+        "title": "เกาะเสม็ด",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Ko_Samet_-_Embarcad%C3%A8re.jpg/500px-Ko_Samet_-_Embarcad%C3%A8re.jpg"
+      },
+      {
+        "title": "หาดแม่รำพึง",
+        "image": "https://live.staticflickr.com/7448/9485386696_50cc2c0d88_b.jpg"
+      },
+      {
+        "title": "สวนผลไม้",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Streuobstwiesen%2C_Blick_auf_Traufgang_und_Lochenh%C3%B6rnle.jpg/500px-Streuobstwiesen%2C_Blick_auf_Traufgang_und_Lochenh%C3%B6rnle.jpg"
+      },
+      {
+        "title": "นิคมแคมป์",
+        "image": "https://live.staticflickr.com/5180/5444281825_8371dbfae3_b.jpg"
+      }
+    ],
+    "foods": [
+      "ผลไม้ระยอง",
+      "ซีฟู้ด",
+      "น้ำปลา"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–เม.ย.",
+    "vibe": "เกาะใกล้กรุง ผลไม้หวานและทะเลใส",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B9%81%E0%B8%AB%E0%B8%A5%E0%B8%A1%E0%B8%AB%E0%B8%8D%E0%B9%89%E0%B8%B2-%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B9%80%E0%B8%AA%E0%B8%A1%E0%B9%87%E0%B8%944.jpg/500px-%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B9%81%E0%B8%AB%E0%B8%A5%E0%B8%A1%E0%B8%AB%E0%B8%8D%E0%B9%89%E0%B8%B2-%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B9%80%E0%B8%AA%E0%B8%A1%E0%B9%87%E0%B8%944.jpg"
+  },
+  {
+    "id": "ratchaburi",
+    "nameTh": "ราชบุรี",
+    "nameEn": "Ratchaburi",
+    "region": "west",
+    "highlights": [
+      {
+        "title": "ตลาดน้ำดำเนินสะดวก",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ratchaburi_Damnoen_Saduak_Floating_Market_1.jpg"
+      },
+      {
+        "title": "เขาวังราชบุรี",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%89%E0%B8%A5%E0%B8%AD%E0%B8%8725%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A8%E0%B8%95%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%A9.jpg/500px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%89%E0%B8%A5%E0%B8%AD%E0%B8%8725%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A8%E0%B8%95%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%A9.jpg"
+      },
+      {
+        "title": "ถ้ำเขาบิน",
+        "image": "https://live.staticflickr.com/3291/3135733382_1d0e12f0da.jpg"
+      }
+    ],
+    "foods": [
+      "ปลาแม่น้ำ",
+      "ผลไม้สวน",
+      "อาหารพื้นถิ่น"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ราชบุรี — ป่าเขาตะวันตก น้ำตก และเส้นทางประวัติศาสตร์",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%9A%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B9%81%E0%B8%81%E0%B9%88%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C.jpg"
+  },
+  {
+    "id": "roi-et",
+    "nameTh": "ร้อยเอ็ด",
+    "nameEn": "Roi Et",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "บึงพลาญชัย",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Roi-Et_-_panoramio_-_Seksan_Phonsuwan_%289%29.jpg/500px-Roi-Et_-_panoramio_-_Seksan_Phonsuwan_%289%29.jpg"
+      },
+      {
+        "title": "พระมหาเจดีย์ชัยมงคล",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Phra_MahaChedi_Chai_Mongkhon_-_panoramio.jpg/500px-Phra_MahaChedi_Chai_Mongkhon_-_panoramio.jpg"
+      },
+      {
+        "title": "สวนสมเด็จ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%AA%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%88%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C_%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AA%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%A9_IMG_6444.jpg/500px-%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%AA%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%88%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C_%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AA%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%A9_IMG_6444.jpg"
+      }
+    ],
+    "foods": [
+      "ส้มตำ",
+      "ลาบ",
+      "ไก่ย่าง"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ร้อยเอ็ด — ใจกว้างแบบอีสาน อาหารรสจัด และท้องทุ่งกว้าง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Wat_Burapha_Phiram%2C_Roi_Et_%28I%29.jpg/500px-Wat_Burapha_Phiram%2C_Roi_Et_%28I%29.jpg"
+  },
+  {
+    "id": "lop-buri",
+    "nameTh": "ลพบุรี",
+    "nameEn": "Lop Buri",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "พระปรางค์สามยอด",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%A2%E0%B8%AD%E0%B8%942.jpg/500px-%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%A2%E0%B8%AD%E0%B8%942.jpg"
+      },
+      {
+        "title": "พระนารายณ์ราชนิเวศน์",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%E0%B8%95%E0%B8%B6%E0%B8%81_12_%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87_%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%93%E0%B9%8C%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%A8%E0%B8%99%E0%B9%8C.jpg/500px-%E0%B8%95%E0%B8%B6%E0%B8%81_12_%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87_%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%93%E0%B9%8C%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%A8%E0%B8%99%E0%B9%8C.jpg"
+      },
+      {
+        "title": "ลิงลพบุรี",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%E0%B8%A5%E0%B8%B4%E0%B8%87%E0%B8%A5%E0%B8%9E%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B9%88%E0%B8%AD%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%AC_-_panoramio.jpg/500px-%E0%B8%A5%E0%B8%B4%E0%B8%87%E0%B8%A5%E0%B8%9E%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B9%88%E0%B8%AD%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%AC_-_panoramio.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ลพบุรี — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A5%E0%B8%9E%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%A2%E0%B8%AD%E0%B8%94_-_panoramio.jpg/500px-%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A5%E0%B8%9E%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%A2%E0%B8%AD%E0%B8%94_-_panoramio.jpg"
+  },
+  {
+    "id": "lampang",
+    "nameTh": "ลำปาง",
+    "nameEn": "Lampang",
+    "region": "north",
+    "highlights": [
+      {
+        "title": "รถม้าลำปาง",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Lampanghorses0005a.jpg"
+      },
+      {
+        "title": "วัดพระธาตุลำปางหลวง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B3%E0%B8%9B%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87.jpg/500px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B3%E0%B8%9B%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87.jpg"
+      },
+      {
+        "title": "เขื่อนแม่งัด",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Mae_Ngat_Somboon_Chon.jpg/500px-Mae_Ngat_Somboon_Chon.jpg"
+      }
+    ],
+    "foods": [
+      "ข้าวซอย",
+      "น้ำพริกหนุ่ม",
+      "ชา/กาแฟดอย"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ลำปาง — อากาศเย็น ขุนเขา และวัฒนธรรมล้านนา",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chaeson_01.jpg/500px-Chaeson_01.jpg"
+  },
+  {
+    "id": "lamphun",
+    "nameTh": "ลำพูน",
+    "nameEn": "Lamphun",
+    "region": "north",
+    "highlights": [
+      {
+        "title": "วัดพระธาตุหริภุญชัย",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Wat_Phra_That_Hariphunchai_%28II%29.jpg/500px-Wat_Phra_That_Hariphunchai_%28II%29.jpg"
+      },
+      {
+        "title": "กู่กำแพงเมือง",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Lamphun_Banner_2.jpg"
+      },
+      {
+        "title": "ตลาดกะหล่ำ",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Burning_mountains_Thailand.JPG"
+      }
+    ],
+    "foods": [
+      "ข้าวซอย",
+      "น้ำพริกหนุ่ม",
+      "ชา/กาแฟดอย"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ลำพูน — อากาศเย็น ขุนเขา และวัฒนธรรมล้านนา",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/%E0%B8%81%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%88%E0%B8%B0%E0%B8%AA%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%87.jpg/500px-%E0%B8%81%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%88%E0%B8%B0%E0%B8%AA%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%87.jpg"
+  },
+  {
+    "id": "si-sa-ket",
+    "nameTh": "ศรีสะเกษ",
+    "nameEn": "Si Sa Ket",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "ปราสาทสระกำแพงใหญ่",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kamphaeng_Yai_0476.jpg/500px-Kamphaeng_Yai_0476.jpg"
+      },
+      {
+        "title": "น้ำตกสำโรงเกียรติ",
+        "image": "https://cbtthailand.dasta.or.th/upload-file-api/Resources/RelateAttraction/Images/RAT330111/1.jpeg"
+      },
+      {
+        "title": "ดงเย็น",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Pha_Nam_Yoi.jpg"
+      }
+    ],
+    "foods": [
+      "ส้มตำ",
+      "ลาบ",
+      "ไก่ย่าง"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ศรีสะเกษ — ใจกว้างแบบอีสาน อาหารรสจัด และท้องทุ่งกว้าง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Rasisalai_dam.jpg/500px-Rasisalai_dam.jpg"
+  },
+  {
+    "id": "sakon-nakhon",
+    "nameTh": "สกลนคร",
+    "nameEn": "Sakon Nakhon",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "พระธาตุเชิงชุม",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Phra_That_Choeng_Chum.jpg"
+      },
+      {
+        "title": "หนองหาร",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Nong_Han_Lake_%282499138321%29.jpg/500px-Nong_Han_Lake_%282499138321%29.jpg"
+      },
+      {
+        "title": "วัดท่าพระ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B8%9E%E0%B8%A3%E0%B8%B0_Wat_Ta_Phra_%281%29.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B8%9E%E0%B8%A3%E0%B8%B0_Wat_Ta_Phra_%281%29.jpg"
+      }
+    ],
+    "foods": [
+      "ส้มตำ",
+      "ลาบ",
+      "ไก่ย่าง"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "สกลนคร — ใจกว้างแบบอีสาน อาหารรสจัด และท้องทุ่งกว้าง",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/0/09/Nong_Han_near_Sakon_Nakhon%2C_Thailand.jpg"
+  },
+  {
+    "id": "songkhla",
+    "nameTh": "สงขลา",
+    "nameEn": "Songkhla",
+    "region": "south",
+    "highlights": [
+      {
+        "title": "ทะเลสาบสงขลา",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Songkhla_Lake_%28747291297%29.jpg/500px-Songkhla_Lake_%28747291297%29.jpg"
+      },
+      {
+        "title": "เกาะยอ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%A2%E0%B8%AD_-_panoramio.jpg/500px-%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%A2%E0%B8%AD_-_panoramio.jpg"
+      },
+      {
+        "title": "หาดสมิหลา",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B8%AA%E0%B8%A1%E0%B8%B4%E0%B8%AB%E0%B8%A5%E0%B8%B2_-_panoramio.jpg/500px-%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B8%AA%E0%B8%A1%E0%B8%B4%E0%B8%AB%E0%B8%A5%E0%B8%B2_-_panoramio.jpg"
+      },
+      {
+        "title": "เมืองเก่า",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%8A%E0%B8%B8%E0%B8%A1_%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2_%E0%B8%AA%E0%B8%B8%E0%B9%82%E0%B8%82%E0%B8%97%E0%B8%B1%E0%B8%A2.jpg"
+      }
+    ],
+    "foods": [
+      "ขนมจีนน้ำยา",
+      "กุ้งแช่น้ำปลา",
+      "โรตี"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "ม.ค.–เม.ย.",
+    "vibe": "ทะเลสาบ หาดทราย และเมืองเก่าฝั่งใต้",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/View_of_Hat_Yai_City_%28I%29.jpg/500px-View_of_Hat_Yai_City_%28I%29.jpg"
+  },
+  {
+    "id": "satun",
+    "nameTh": "สตูล",
+    "nameEn": "Satun",
+    "region": "south",
+    "highlights": [
+      {
+        "title": "เกาะหลีเป๊ะ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Ao_Sunset%2C_Koh_Lipe_%282007-03-321%29.jpg/500px-Ao_Sunset%2C_Koh_Lipe_%282007-03-321%29.jpg"
+      },
+      {
+        "title": "อุทยานแห่งชาติตะรุเตา",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Satun_Ko_Yang.jpg/500px-Satun_Ko_Yang.jpg"
+      },
+      {
+        "title": "ถ้ำเลสเตโกดอน",
+        "image": "https://cbtthailand.dasta.or.th/upload-file-api/Resources/RelateAttraction/Images/RAT910003/1.jpeg"
+      }
+    ],
+    "foods": [
+      "แกงไตปลา",
+      "โรตี",
+      "ขนมจีนน้ำยา"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "ม.ค.–เม.ย.",
+    "vibe": "สตูล — ทะเลสองฝั่ง เครื่องเทศ และจังหวะชีวิตสายใต้",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Pak_Nam%2C_La-ngu_District%2C_Satun%2C_Thailand_-_panoramio.jpg/500px-Pak_Nam%2C_La-ngu_District%2C_Satun%2C_Thailand_-_panoramio.jpg"
+  },
+  {
+    "id": "samut-prakan",
+    "nameTh": "สมุทรปราการ",
+    "nameEn": "Samut Prakan",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "เมืองโบราณ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%9A%E0%B8%A3%E0%B8%B2%E0%B8%93_%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%97%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3_Ancient_City%2CSamutprakan_%28104%29.jpg/500px-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%9A%E0%B8%A3%E0%B8%B2%E0%B8%93_%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%97%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3_Ancient_City%2CSamutprakan_%28104%29.jpg"
+      },
+      {
+        "title": "พระสมุทรเจดีย์",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/%282023%29_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%97%E0%B8%A3%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C_%E0%B8%AD.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%97%E0%B8%A3%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C_%E0%B8%88.%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%97%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3_%2819%29.jpg/500px-%282023%29_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%97%E0%B8%A3%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C_%E0%B8%AD.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%97%E0%B8%A3%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C_%E0%B8%88.%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%97%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3_%2819%29.jpg"
+      },
+      {
+        "title": "ตลาดน้ำบางน้ำผึ้ง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Phra_Pradaeng_District%2C_Samut_Prakan%2C_Thailand_-_panoramio_%281%29.jpg/500px-Phra_Pradaeng_District%2C_Samut_Prakan%2C_Thailand_-_panoramio_%281%29.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "สมุทรปราการ — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/The_most_significant_Buddhist_temple_of_Samut_Prakan_province_south_of_Bangkok_is_Wat_Phra_Samut_Chedi.jpg/500px-The_most_significant_Buddhist_temple_of_Samut_Prakan_province_south_of_Bangkok_is_Wat_Phra_Samut_Chedi.jpg"
+  },
+  {
+    "id": "samut-songkhram",
+    "nameTh": "สมุทรสงคราม",
+    "nameEn": "Samut Songkhram",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "ตลาดน้ำอัมพวา",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Amphawa_Floating_Market_%28II%29.jpg/500px-Amphawa_Floating_Market_%28II%29.jpg"
+      },
+      {
+        "title": "โบสถ์คริสต์แม่พระบังเกิด",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Nativity_of_Our_Lady_Cathedral%2C_Bang_Nok_Kwaek%2C_Samut_Songkhram.jpg/500px-Nativity_of_Our_Lady_Cathedral%2C_Bang_Nok_Kwaek%2C_Samut_Songkhram.jpg"
+      },
+      {
+        "title": "สถานีรถไฟแม่กลอง",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/%E0%B8%9B%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%B5%E0%B8%A3%E0%B8%96%E0%B9%84%E0%B8%9F%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%81%E0%B8%A5%E0%B8%AD%E0%B8%87.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "สมุทรสงคราม — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Wat_Amphawan_Chetiyaram_%282022-06%29_-_img_01.jpg/500px-Wat_Amphawan_Chetiyaram_%282022-06%29_-_img_01.jpg"
+  },
+  {
+    "id": "samut-sakhon",
+    "nameTh": "สมุทรสาคร",
+    "nameEn": "Samut Sakhon",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "ตลาดมหาชัย",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%8A%E0%B8%B1%E0%B8%A2.jpg/500px-%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%8A%E0%B8%B1%E0%B8%A2.jpg"
+      },
+      {
+        "title": "วัดเจริญสุขาราม",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Wat_Pa_Tha_Sai.jpg"
+      },
+      {
+        "title": "วิหารพระสมุทร",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%97%E0%B8%A3%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "สมุทรสาคร — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C_%28%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%29_04.jpg/500px-%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C_%28%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%29_04.jpg"
+  },
+  {
+    "id": "saraburi",
+    "nameTh": "สระบุรี",
+    "nameEn": "Saraburi",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "วัดพระพุทธบาท",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%9A%E0%B8%B2%E0%B8%97.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%9A%E0%B8%B2%E0%B8%97.jpg"
+      },
+      {
+        "title": "น้ำตกเจ็ดสาวน้อย",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Waterfall_7Girls.jpg/500px-Waterfall_7Girls.jpg"
+      },
+      {
+        "title": "เขื่อนป่าสักชลสิทธิ์",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/%E0%B9%80%E0%B8%82%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B8%81%E0%B8%8A%E0%B8%A5%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B4%E0%B9%8C.jpg/500px-%E0%B9%80%E0%B8%82%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B8%81%E0%B8%8A%E0%B8%A5%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B4%E0%B9%8C.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "สระบุรี — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Watphrabuddhabat_06.jpg/500px-Watphrabuddhabat_06.jpg"
+  },
+  {
+    "id": "sa-kaeo",
+    "nameTh": "สระแก้ว",
+    "nameEn": "Sa Kaeo",
+    "region": "east",
+    "highlights": [
+      {
+        "title": "ปราสาทสด๊กก๊อกธม",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B8%AA%E0%B8%94%E0%B9%8A%E0%B8%81%E0%B8%81%E0%B9%8A%E0%B8%AD%E0%B8%81%E0%B8%98%E0%B8%A1.jpg/500px-%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B8%AA%E0%B8%94%E0%B9%8A%E0%B8%81%E0%B8%81%E0%B9%8A%E0%B8%AD%E0%B8%81%E0%B8%98%E0%B8%A1.jpg"
+      },
+      {
+        "title": "ตลาดโรงเกลือ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Intercity_buses_in_Bangkok_%2870%29.jpg/500px-Intercity_buses_in_Bangkok_%2870%29.jpg"
+      },
+      {
+        "title": "น้ำตกเขาอีโต้",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Pang_Sida_Waterfall.jpg"
+      }
+    ],
+    "foods": [
+      "ซีฟู้ด",
+      "ผลไม้ตามฤดูกาล",
+      "น้ำพริก"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–เม.ย.",
+    "vibe": "สระแก้ว — อ่าวไทยฝั่งตะวันออก หาดใกล้กรุงและผลไม้หวาน",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Lalu-022.jpg/500px-Lalu-022.jpg"
+  },
+  {
+    "id": "sing-buri",
+    "nameTh": "สิงห์บุรี",
+    "nameEn": "Sing Buri",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "วัดพระนอนจักรสีห์",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%AD%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%AA%E0%B8%B5%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%AD%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%AA%E0%B8%B5%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg/500px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%AD%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%AA%E0%B8%B5%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%AD%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%AA%E0%B8%B5%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg"
+      },
+      {
+        "title": "อนุสรณ์ดอนเจดีย์",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Donchediwarmrl0609.jpg"
+      },
+      {
+        "title": "แม่น้ำเจ้าพระยาสิงห์บุรี",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2011_Ayutthaya_floods.JPG/500px-2011_Ayutthaya_floods.JPG"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "สิงห์บุรี — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Bang_Rachan_monument.png/500px-Bang_Rachan_monument.png"
+  },
+  {
+    "id": "suphan-buri",
+    "nameTh": "สุพรรณบุรี",
+    "nameEn": "Suphan Buri",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "ดอนเจดีย์",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Donchediwarmrl0609.jpg"
+      },
+      {
+        "title": "วัดป่าเลไลยก์",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B9%84%E0%B8%A5%E0%B8%A2%E0%B8%81%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B8%88.%E0%B8%AA%E0%B8%B8%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%93%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%2819%29.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B9%84%E0%B8%A5%E0%B8%A2%E0%B8%81%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B8%88.%E0%B8%AA%E0%B8%B8%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%93%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%2819%29.jpg"
+      },
+      {
+        "title": "บึงฉวาก",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Fish_apolloshark.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "สุพรรณบุรี — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%8A%E0%B8%B8%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%9B%E0%B8%B5_001.jpg/500px-%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%8A%E0%B8%B8%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%9B%E0%B8%B5_001.jpg"
+  },
+  {
+    "id": "surat-thani",
+    "nameTh": "สุราษฎร์ธานี",
+    "nameEn": "Surat Thani",
+    "region": "south",
+    "highlights": [
+      {
+        "title": "เกาะสมุย",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Chaweng-beach_koh_Samui.jpg/500px-Chaweng-beach_koh_Samui.jpg"
+      },
+      {
+        "title": "เกาะพะงัน",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Koh_Phangan_Haad_Rin_sunset2.jpg/500px-Koh_Phangan_Haad_Rin_sunset2.jpg"
+      },
+      {
+        "title": "เขาสก",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Karst_formations_on_Cheow_Lan_Lake%2C_Thailand.jpg/500px-Karst_formations_on_Cheow_Lan_Lake%2C_Thailand.jpg"
+      },
+      {
+        "title": "อ่าวท่าเลน",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%99_-_panoramio.jpg"
+      }
+    ],
+    "foods": [
+      "ขนมจีนน้ำยา",
+      "อาหารใต้",
+      "ผลไม้สวน"
+    ],
+    "daysSuggested": 4,
+    "bestTime": "ม.ค.–เม.ย.",
+    "vibe": "เกาะสวรรค์และป่าเขตร้อนอันดามันฝั่งอ่าว",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/1022_KhaoSokNationalPark_2.jpg/500px-1022_KhaoSokNationalPark_2.jpg"
+  },
+  {
+    "id": "surin",
+    "nameTh": "สุรินทร์",
+    "nameEn": "Surin",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "ปราสาทศีขรภูมิ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Prasat_Sikhoraphum_-_Sikhoraphum_edit1.jpg/500px-Prasat_Sikhoraphum_-_Sikhoraphum_edit1.jpg"
+      },
+      {
+        "title": "หมู่บ้านช้างตากลาง",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Icleb_u2.jpg"
+      },
+      {
+        "title": "งานช้างสุรินทร์",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Surin_round_up.jpg"
+      }
+    ],
+    "foods": [
+      "ส้มตำ",
+      "ลาบ",
+      "ไก่ย่าง"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "สุรินทร์ — ใจกว้างแบบอีสาน อาหารรสจัด และท้องทุ่งกว้าง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Monument_of_Phaya_Surin_Phakdi_Si_Narong_Changwang_-_Surin.jpg/500px-Monument_of_Phaya_Surin_Phakdi_Si_Narong_Changwang_-_Surin.jpg"
+  },
+  {
+    "id": "sukhothai",
+    "nameTh": "สุโขทัย",
+    "nameEn": "Sukhothai",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "อุทยานประวัติศาสตร์สุโขทัย",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Wat_Mahathat%2C_Sukhothai_%28I%29.jpg/500px-Wat_Mahathat%2C_Sukhothai_%28I%29.jpg"
+      },
+      {
+        "title": "ศรีสัชนาลัย",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B9%8C%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AA%E0%B8%B1%E0%B8%8A%E0%B8%99%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2_003.jpg/500px-%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B9%8C%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AA%E0%B8%B1%E0%B8%8A%E0%B8%99%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2_003.jpg"
+      },
+      {
+        "title": "ล่องเรือรอบเมืองเก่า",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Nangsue_Sanya_Thang_Phra_Ratcha_Maitri_Prathet_Amerikan_Lae_Prathet_Sayam.djvu/page1-960px-Nangsue_Sanya_Thang_Phra_Ratcha_Maitri_Prathet_Amerikan_Lae_Prathet_Sayam.djvu.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวสุโขทัย",
+      "ขนมไทย",
+      "ผลไม้"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "รุ่งอรุณแห่งอาณาจักรไทยในทุ่งโบราณสถาน",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Chaliang_-_Wat_Phra_Si_Rattana_Mahathat_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8_%E0%B9%80%E0%B8%8A%E0%B8%A5%E0%B8%B5%E0%B8%A2%E0%B8%87_%282026%29_-_img_01.jpg/500px-Chaliang_-_Wat_Phra_Si_Rattana_Mahathat_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8_%E0%B9%80%E0%B8%8A%E0%B8%A5%E0%B8%B5%E0%B8%A2%E0%B8%87_%282026%29_-_img_01.jpg"
+  },
+  {
+    "id": "nong-khai",
+    "nameTh": "หนองคาย",
+    "nameEn": "Nong Khai",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "พระธาตุหล้าหนอง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Phrathat_Nong_Khai.JPG/500px-Phrathat_Nong_Khai.JPG"
+      },
+      {
+        "title": "สะพานมิตรภาพไทย-ลาว",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/%E0%B8%9A%E0%B8%99%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%A0%E0%B8%B2%E0%B8%9E_%E0%B9%84%E0%B8%97%E0%B8%A2-%E0%B8%A5%E0%B8%B2%E0%B8%A7_-_panoramio.jpg/500px-%E0%B8%9A%E0%B8%99%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%A0%E0%B8%B2%E0%B8%9E_%E0%B9%84%E0%B8%97%E0%B8%A2-%E0%B8%A5%E0%B8%B2%E0%B8%A7_-_panoramio.jpg"
+      },
+      {
+        "title": "ตลาดท่าเสด็จ",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%AA%E0%B8%94%E0%B9%87%E0%B8%88%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%95.jpg"
+      }
+    ],
+    "foods": [
+      "ส้มตำ",
+      "ลาบ",
+      "ไก่ย่าง"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "หนองคาย — ใจกว้างแบบอีสาน อาหารรสจัด และท้องทุ่งกว้าง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Nongkhai_City_2015.jpg/500px-Nongkhai_City_2015.jpg"
+  },
+  {
+    "id": "nong-bua-lam-phu",
+    "nameTh": "หนองบัวลำภู",
+    "nameEn": "Nong Bua Lam Phu",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "ถ้ำเอราวัณ",
+        "image": "https://live.staticflickr.com/73/183136049_8a782074b3_b.jpg"
+      },
+      {
+        "title": "วัดถ้ำกลองเพล",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%96%E0%B9%88%E0%B8%B3%E0%B8%81%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%A5.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%96%E0%B9%88%E0%B8%B3%E0%B8%81%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%A5.jpg"
+      },
+      {
+        "title": "อุทยานแห่งชาติภูเก้า-ภูคัน",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Koh_Mak_%28island%29%2C_Thailand%2C_Palms_on_the_beach.jpg/500px-Koh_Mak_%28island%29%2C_Thailand%2C_Palms_on_the_beach.jpg"
+      }
+    ],
+    "foods": [
+      "ส้มตำ",
+      "ลาบ",
+      "ไก่ย่าง"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "หนองบัวลำภู — ใจกว้างแบบอีสาน อาหารรสจัด และท้องทุ่งกว้าง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Erawan_Caves_Nongbualamphu_Thailand.jpg/500px-Erawan_Caves_Nongbualamphu_Thailand.jpg"
+  },
+  {
+    "id": "amnat-charoen",
+    "nameTh": "อำนาจเจริญ",
+    "nameEn": "Amnat Charoen",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "พระมงคลมิ่งเมือง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Mingmuang.jpg/500px-Mingmuang.jpg"
+      },
+      {
+        "title": "หาดคุ้งน้ำโขง",
+        "image": "https://live.staticflickr.com/65535/50611583636_10292a5f0f_b.jpg"
+      },
+      {
+        "title": "วัดศรีเมือง",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Nakhon_Nayok_-_Wat_Si_Mueang_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81_%282024_Dec%29_-_img_10.jpg"
+      }
+    ],
+    "foods": [
+      "ส้มตำ",
+      "ลาบ",
+      "ไก่ย่าง"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "อำนาจเจริญ — ใจกว้างแบบอีสาน อาหารรสจัด และท้องทุ่งกว้าง",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/8/82/%E0%B8%AD%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%88%E0%B9%80%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%8D%E0%B8%9B%E0%B8%B1%E0%B8%88%E0%B8%88%E0%B8%B8%E0%B8%9A%E0%B8%B1%E0%B8%99.jpg"
+  },
+  {
+    "id": "udon-thani",
+    "nameTh": "อุดรธานี",
+    "nameEn": "Udon Thani",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "บ้านเชียง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ban_Chiang_Museum_Excavation.JPG/500px-Ban_Chiang_Museum_Excavation.JPG"
+      },
+      {
+        "title": "ทะเลบัวแดง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Red_Lotus_Lake%2C_Thailand.jpg/500px-Red_Lotus_Lake%2C_Thailand.jpg"
+      },
+      {
+        "title": "ทุ่งศรีเมืองอุดร",
+        "image": "https://live.staticflickr.com/65535/52169283214_f387b6d131_b.jpg"
+      }
+    ],
+    "foods": [
+      "ก้อย",
+      "ลาบเป็ด",
+      "ส้มตำ"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "อารยธรรมโบราณกับทะเลสาบสีชมพู",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/%E0%B8%9E%E0%B8%B4%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%AD%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5_01.JPG/500px-%E0%B8%9E%E0%B8%B4%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%AD%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5_01.JPG"
+  },
+  {
+    "id": "uttaradit",
+    "nameTh": "อุตรดิตถ์",
+    "nameEn": "Uttaradit",
+    "region": "north",
+    "highlights": [
+      {
+        "title": "ศรีเทพนคร",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Khao_Khlang_Nok_%28southwest_view%29_July_2025.jpg/500px-Khao_Khlang_Nok_%28southwest_view%29_July_2025.jpg"
+      },
+      {
+        "title": "เขื่อนสิริกิติ์",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Sirikit_Dam_IMG_7748.jpg/500px-Sirikit_Dam_IMG_7748.jpg"
+      },
+      {
+        "title": "วัดพระบรมธาตุทุ่งยั้ง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Laplae_-_Wat_Phra_Borommathat_Thung_Yang_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%A3%E0%B8%A1%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%97%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%A2%E0%B8%B1%E0%B9%89%E0%B8%87_%282026%29_-_img_08.jpg/500px-Laplae_-_Wat_Phra_Borommathat_Thung_Yang_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%A3%E0%B8%A1%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%97%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%A2%E0%B8%B1%E0%B9%89%E0%B8%87_%282026%29_-_img_08.jpg"
+      }
+    ],
+    "foods": [
+      "ข้าวซอย",
+      "น้ำพริกหนุ่ม",
+      "ชา/กาแฟดอย"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "อุตรดิตถ์ — อากาศเย็น ขุนเขา และวัฒนธรรมล้านนา",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4_%E0%B8%A0%E0%B8%B9%E0%B8%AA%E0%B8%AD%E0%B8%A2%E0%B8%94%E0%B8%B2%E0%B8%A7.jpg/500px-%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4_%E0%B8%A0%E0%B8%B9%E0%B8%AA%E0%B8%AD%E0%B8%A2%E0%B8%94%E0%B8%B2%E0%B8%A7.jpg"
+  },
+  {
+    "id": "uthai-thani",
+    "nameTh": "อุทัยธานี",
+    "nameEn": "Uthai Thani",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "ตลาดน้ำสะพานอุทัย",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Wat_Khao_Sakae_Krang_in_Uthai_Thani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      },
+      {
+        "title": "วัดถ้ำวิหารทอง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%96%E0%B9%89%E0%B8%B3%E0%B8%A3%E0%B8%87%E0%B8%84%E0%B9%8C_%E0%B8%88.%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_04.JPG/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%96%E0%B9%89%E0%B8%B3%E0%B8%A3%E0%B8%87%E0%B8%84%E0%B9%8C_%E0%B8%88.%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_04.JPG"
+      },
+      {
+        "title": "เขื่อนทับเสลา",
+        "image": "https://cms.dmpcdn.com/travel/2023/08/30/fd5072a0-46ef-11ee-a02f-31b9d3b838ea_webp_original.webp"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "อุทัยธานี — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%97%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B4%E0%B8%A1_%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%B1%E0%B8%A2%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5_%E6%B0%B4_%E5%B0%BE_%E8%81%96_%E5%A8%98_-_%E5%A4%A9_%E5%90%8E_%E8%81%96_%E6%AF%8D_Hainanese_Temple_%E5%A4%A9%E5%90%8E%E5%AE%AE_-_panoramio_%287%29.jpg/500px-%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%97%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B4%E0%B8%A1_%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%B1%E0%B8%A2%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5_%E6%B0%B4_%E5%B0%BE_%E8%81%96_%E5%A8%98_-_%E5%A4%A9_%E5%90%8E_%E8%81%96_%E6%AF%8D_Hainanese_Temple_%E5%A4%A9%E5%90%8E%E5%AE%AE_-_panoramio_%287%29.jpg"
+  },
+  {
+    "id": "ubon-ratchathani",
+    "nameTh": "อุบลราชธานี",
+    "nameEn": "Ubon Ratchathani",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "ผาแต้ม",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Pha_Taem_Cave_Paintings_20251226_%28II%29.jpg/500px-Pha_Taem_Cave_Paintings_20251226_%28II%29.jpg"
+      },
+      {
+        "title": "แม่น้ำโขง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mekong_River_in_Khong_Chiam.jpg/500px-Mekong_River_in_Khong_Chiam.jpg"
+      },
+      {
+        "title": "เทียนพรรษา",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B5_%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%96%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%A9%E0%B8%B2%E0%B9%81%E0%B8%81%E0%B9%88%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%97%E0%B8%B9%E0%B8%95_-_Flickr_-_Abhisit_Vejjajiva.jpg/500px-thumbnail.jpg"
+      },
+      {
+        "title": "อุทยานแห่งชาติผาแต้ม",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/1074_%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%AA%E0%B8%B5%E0%B8%9A%E0%B8%99%E0%B8%9C%E0%B8%B2%E0%B9%81%E0%B8%95%E0%B9%89%E0%B8%A1_%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%9C%E0%B8%B2%E0%B9%81%E0%B8%95%E0%B9%89%E0%B8%A1.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยจั๊บญวน",
+      "ลาบ",
+      "หมกหน่อไม้"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ลายสลักหินริมโขงและเทศกาลเทียน",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/%E0%B9%81%E0%B8%AA%E0%B8%87%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9C%E0%B8%B2%E0%B8%8A%E0%B8%B0%E0%B8%99%E0%B8%B0%E0%B9%84%E0%B8%94_01.jpg/500px-%E0%B9%81%E0%B8%AA%E0%B8%87%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9C%E0%B8%B2%E0%B8%8A%E0%B8%B0%E0%B8%99%E0%B8%B0%E0%B9%84%E0%B8%94_01.jpg"
+  },
+  {
+    "id": "ang-thong",
+    "nameTh": "อ่างทอง",
+    "nameEn": "Ang Thong",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "วัดม่วง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B9%88%E0%B8%A7%E0%B8%87_%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_06.JPG/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B9%88%E0%B8%A7%E0%B8%87_%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_06.JPG"
+      },
+      {
+        "title": "วัดขุนอินทประมูล",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Ang_Thong_-_Pho_Thong_%282024%29_Reclining_Buddha_Wat_Khun_Inthapramun_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%B8%E0%B8%99%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%A5_-_img_27.jpg/500px-Ang_Thong_-_Pho_Thong_%282024%29_Reclining_Buddha_Wat_Khun_Inthapramun_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%B8%E0%B8%99%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%A5_-_img_27.jpg"
+      },
+      {
+        "title": "แม่น้ำเจ้าพระยาอ่างทอง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/AngThongWThaSuthawat-0609a.jpg/500px-AngThongWThaSuthawat-0609a.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "อ่างทอง — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Angthong_Wat_Muang_3.jpg/500px-Angthong_Wat_Muang_3.jpg"
+  },
+  {
+    "id": "chiang-rai",
+    "nameTh": "เชียงราย",
+    "nameEn": "Chiang Rai",
+    "region": "north",
+    "highlights": [
+      {
+        "title": "วัดร่องขุ่น",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Wat_Rong_Khun1.jpg/500px-Wat_Rong_Khun1.jpg"
+      },
+      {
+        "title": "สามเหลี่ยมทองคำ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Chiang_Saen%2C_Golden_Triangle%2C_Mekong_River%2C_Thailand.jpg/500px-Chiang_Saen%2C_Golden_Triangle%2C_Mekong_River%2C_Thailand.jpg"
+      },
+      {
+        "title": "ดอยแม่สลอง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2014_0531_Cr%C3%A8me_br%C3%BBl%C3%A9e_Doi_Mae_Salong_%28cropped%29.jpg/500px-2014_0531_Cr%C3%A8me_br%C3%BBl%C3%A9e_Doi_Mae_Salong_%28cropped%29.jpg"
+      },
+      {
+        "title": "วัดร่องเสือเต้น",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Chiang_Rai_Blue_Temple_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99.jpg/500px-Chiang_Rai_Blue_Temple_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99.jpg"
+      }
+    ],
+    "foods": [
+      "ชาอัสสัม",
+      "น้ำพริกหนุ่ม",
+      "แคบหมู"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ศิลปะสีขาว ไร่ชา และขอบฟ้าเหนือสุด",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Chiangrai_Montage.jpg/500px-Chiangrai_Montage.jpg"
+  },
+  {
+    "id": "chiang-mai",
+    "nameTh": "เชียงใหม่",
+    "nameEn": "Chiang Mai",
+    "region": "north",
+    "highlights": [
+      {
+        "title": "ดอยสุเทพ",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B8%AA%E0%B8%B8%E0%B9%80%E0%B8%97%E0%B8%9E.jpg"
+      },
+      {
+        "title": "วัดพระธาตุดอยสุเทพ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Wat_Phra_That_Doi_Suthep_%28I%29.jpg/500px-Wat_Phra_That_Doi_Suthep_%28I%29.jpg"
+      },
+      {
+        "title": "ถนนคนเดินวันอาทิตย์",
+        "image": "https://live.staticflickr.com/8616/15840962819_ff53a97415_b.jpg"
+      },
+      {
+        "title": "อุทยานดอยอินทนนท์",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Wachirathan_Waterfall_2025.jpg"
+      }
+    ],
+    "foods": [
+      "ข้าวซอย",
+      "แกงฮังเล",
+      "ไส้อั่ว"
+    ],
+    "daysSuggested": 4,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ขุนเขา วัดเก่า และคาเฟ่ในหุบเขา",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Near_the_Top_of_Doi_Inthanon_2014.jpg/500px-Near_the_Top_of_Doi_Inthanon_2014.jpg"
+  },
+  {
+    "id": "phetchaburi",
+    "nameTh": "เพชรบุรี",
+    "nameEn": "Phetchaburi",
+    "region": "west",
+    "highlights": [
+      {
+        "title": "พระนครคีรี",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Phra_Nakhon_Khiri_%28I%29.jpg/500px-Phra_Nakhon_Khiri_%28I%29.jpg"
+      },
+      {
+        "title": "หาดเจ้าสำราญ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%B2%E0%B8%8D_%E0%B8%88.%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_-_panoramio.jpg/500px-%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%B2%E0%B8%8D_%E0%B8%88.%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_-_panoramio.jpg"
+      },
+      {
+        "title": "ถ้ำเขาหลวง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Amazing_thailand.JPG/500px-Amazing_thailand.JPG"
+      },
+      {
+        "title": "ตลาดริมคลอง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Wat_Nimmanoradee_Floating_Market.jpg/500px-Wat_Nimmanoradee_Floating_Market.jpg"
+      }
+    ],
+    "foods": [
+      "ข้าวแช่",
+      "ขนมหม้อแกง",
+      "ของหวานเพชรบุรี"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "วังบนเขากับขนมหวานชื่อก้อง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Khao_Phanoen_Thung_viewpoint_Kaeng_Krachan_National_Park_4.jpg/500px-Khao_Phanoen_Thung_viewpoint_Kaeng_Krachan_National_Park_4.jpg"
+  },
+  {
+    "id": "phetchabun",
+    "nameTh": "เพชรบูรณ์",
+    "nameEn": "Phetchabun",
+    "region": "central",
+    "highlights": [
+      {
+        "title": "เขาค้อ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%AB%E0%B8%A1%E0%B8%AD%E0%B8%81%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%B3%E0%B9%80%E0%B8%A0%E0%B8%AD%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%84%E0%B9%89%E0%B8%AD_Morning_%40_Khao_Kho_Thailand_-_panoramio.jpg/500px-%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%AB%E0%B8%A1%E0%B8%AD%E0%B8%81%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%B3%E0%B9%80%E0%B8%A0%E0%B8%AD%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%84%E0%B9%89%E0%B8%AD_Morning_%40_Khao_Kho_Thailand_-_panoramio.jpg"
+      },
+      {
+        "title": "วัดพระธาตุผาซ่อนแก้ว",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/%E0%B8%9C%E0%B8%B2%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7.jpg"
+      },
+      {
+        "title": "ทุ่งแสลงหลวง",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/KaengSophaBelow.jpg"
+      }
+    ],
+    "foods": [
+      "ก๋วยเตี๋ยวเรือ",
+      "ข้าวแช่",
+      "ขนมไทย"
+    ],
+    "daysSuggested": 2,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "เพชรบูรณ์ — หัวใจแผ่นดิน แม่น้ำและประวัติศาสตร์ใกล้กรุง",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Phu_Thap_Boek_1.jpg/500px-Phu_Thap_Boek_1.jpg"
+  },
+  {
+    "id": "loei",
+    "nameTh": "เลย",
+    "nameEn": "Loei",
+    "region": "northeast",
+    "highlights": [
+      {
+        "title": "ภูเรือ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Phu_ruea53.JPG/500px-Phu_ruea53.JPG"
+      },
+      {
+        "title": "ภูกระดึง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/%E0%B8%A0%E0%B8%B9%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B6%E0%B8%87.jpg/500px-%E0%B8%A0%E0%B8%B9%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B6%E0%B8%87.jpg"
+      },
+      {
+        "title": "เชียงคาน",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B2%E0%B8%99_-_panoramio.jpg/500px-%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B2%E0%B8%99_-_panoramio.jpg"
+      },
+      {
+        "title": "วัดศรีภูมิ",
+        "image": "https://live.staticflickr.com/65535/49291637516_80bd369234_b.jpg"
+      }
+    ],
+    "foods": [
+      "ไส้อั่ว",
+      "กาแฟภูเรือ",
+      "ของป่า"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "ภูเขาหนาวที่สุดของอีสานและริมโขงเชียงคาน",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Attractions_in_Loei_province.png"
+  },
+  {
+    "id": "phrae",
+    "nameTh": "แพร่",
+    "nameEn": "Phrae",
+    "region": "north",
+    "highlights": [
+      {
+        "title": "วัดพระหลวง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Sukhothai_-_Wat_Phra_Phai_Luang_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%A2%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87_%282025%29_-_img_19.jpg/500px-Sukhothai_-_Wat_Phra_Phai_Luang_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%A2%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87_%282025%29_-_img_19.jpg"
+      },
+      {
+        "title": "บ้านไม้เก่า",
+        "image": "https://live.staticflickr.com/5442/17365815066_f3c0108a0e_b.jpg"
+      },
+      {
+        "title": "วนอุทยานแห่งชาติแม่ยม",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%94%E0%B8%AD%E0%B8%A2.jpg/500px-%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%94%E0%B8%AD%E0%B8%A2.jpg"
+      }
+    ],
+    "foods": [
+      "ข้าวซอย",
+      "น้ำพริกหนุ่ม",
+      "ชา/กาแฟดอย"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "แพร่ — อากาศเย็น ขุนเขา และวัฒนธรรมล้านนา",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Phae_Mueang_Phi_Forest_Park1.jpg/500px-Phae_Mueang_Phi_Forest_Park1.jpg"
+  },
+  {
+    "id": "mae-hong-son",
+    "nameTh": "แม่ฮ่องสอน",
+    "nameEn": "Mae Hong Son",
+    "region": "north",
+    "highlights": [
+      {
+        "title": "ปางอุ๋ง",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Pang_Ung_%28Pang_Oong%29_-_Swan_with_fog.jpg/500px-Pang_Ung_%28Pang_Oong%29_-_Swan_with_fog.jpg"
+      },
+      {
+        "title": "เมืองสามหมอก",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%81%E0%B8%AA%E0%B8%99_%28%E0%B8%A2%E0%B8%B8%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%29_%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%B4%E0%B8%94%E0%B9%81%E0%B8%81%E0%B9%88%E0%B8%97%E0%B8%AD%E0%B8%87.jpg/500px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%81%E0%B8%AA%E0%B8%99_%28%E0%B8%A2%E0%B8%B8%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%29_%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%B4%E0%B8%94%E0%B9%81%E0%B8%81%E0%B9%88%E0%B8%97%E0%B8%AD%E0%B8%87.jpg"
+      },
+      {
+        "title": "วัดจองคำ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%88%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%B3_%E0%B8%AD%E0%B8%B3%E0%B9%80%E0%B8%A0%E0%B8%AD%E0%B8%87%E0%B8%B2%E0%B8%A7_%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A5%E0%B8%B3%E0%B8%9B%E0%B8%B2%E0%B8%87_%28%E0%B8%9E.%E0%B8%A8._2508%29.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%88%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%B3_%E0%B8%AD%E0%B8%B3%E0%B9%80%E0%B8%A0%E0%B8%AD%E0%B8%87%E0%B8%B2%E0%B8%A7_%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A5%E0%B8%B3%E0%B8%9B%E0%B8%B2%E0%B8%87_%28%E0%B8%9E.%E0%B8%A8._2508%29.jpg"
+      },
+      {
+        "title": "ดอยแม่ยะ",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%A2%E0%B8%B0_%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%99%E0%B8%99%E0%B8%97%E0%B9%8C.jpg/500px-%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%A2%E0%B8%B0_%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%99%E0%B8%99%E0%B8%97%E0%B9%8C.jpg"
+      }
+    ],
+    "foods": [
+      "ชา",
+      "อาหารไทใหญ่",
+      "ข้าวหลาม"
+    ],
+    "daysSuggested": 3,
+    "bestTime": "พ.ย.–ก.พ.",
+    "vibe": "หุบเขาหมอกและเส้นทางคดเคี้ยวที่สุดในไทย",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Kor5.jpg/500px-Kor5.jpg"
+  }
+]

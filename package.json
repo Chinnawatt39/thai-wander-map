@@ -1,0 +1,29 @@
+{
+  "name": "thai-wander-map",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "images:fetch": "python3 scripts/fetch-real-images.py",
+    "images:dedupe": "python3 scripts/dedupe-images.py",
+    "images:status": "python3 -c \"import json;from collections import Counter;p=json.load(open('src/data/image-progress.json'));print(Counter(v['status'] for v in p['provinces'].values()))\""
+  },
+  "dependencies": {
+    "html-to-image": "^1.11.13",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}

@@ -1,0 +1,163 @@
+.infographic-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  place-items: start center;
+  overflow: auto;
+  padding: 1rem;
+  background: rgba(11, 43, 54, 0.78);
+  backdrop-filter: blur(6px);
+}
+
+.infographic-shell {
+  width: min(400px, 100%);
+  margin: auto;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.infographic-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.infographic-card {
+  overflow: hidden;
+  background: var(--bg-deep);
+  color: var(--sand);
+  border-radius: 6px;
+  font-family: var(--font-body);
+}
+
+.info-masthead {
+  background: var(--accent);
+  color: var(--bg-deep);
+  padding: 1.15rem 1.45rem 1.2rem;
+}
+
+.info-brand {
+  margin: 0;
+  font-family: var(--font-display);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+
+.info-kicker {
+  margin: 0.15rem 0 0;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.infographic-card h2 {
+  margin: 0.55rem 0 0;
+  font-family: var(--font-display);
+  font-size: 2.15rem;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.info-en {
+  margin: 0.3rem 0 0;
+  font-size: 0.95rem;
+  color: rgba(11, 43, 54, 0.72);
+}
+
+.info-facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem 1rem;
+  margin: 0;
+  padding: 1.15rem 1.45rem 0.2rem;
+}
+
+.info-facts div {
+  margin: 0;
+}
+
+.info-facts dt {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--ink-dim);
+}
+
+.info-facts dd {
+  margin: 0.15rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+
+.info-section {
+  margin-top: 1.05rem;
+  padding: 0 1.45rem;
+}
+
+.info-section h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.info-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: trip;
+}
+
+.info-list li {
+  counter-increment: trip;
+  display: grid;
+  grid-template-columns: 2.1rem minmax(0, 1fr);
+  gap: 0.55rem;
+  align-items: baseline;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid rgba(155, 199, 210, 0.18);
+  font-size: 1rem;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+.info-list li::before {
+  content: counter(trip, decimal-leading-zero);
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent-action);
+}
+
+.info-foot {
+  margin: 1.15rem 0 0;
+  padding: 0 1.45rem 1.25rem;
+  text-align: left;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-dim);
+}
+
+@media (max-width: 900px) {
+  .infographic-overlay {
+    padding: 0.75rem;
+    place-items: start stretch;
+  }
+
+  .infographic-shell {
+    width: 100%;
+  }
+
+  .infographic-card h2 {
+    font-size: 1.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .infographic-overlay {
+    backdrop-filter: none;
+  }
+}
